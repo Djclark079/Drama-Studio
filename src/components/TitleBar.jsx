@@ -262,14 +262,14 @@ function TitleBar({
         <button
           onClick={handleMinimize}
           className="no-drag w-10 h-10 flex items-center justify-center hover:bg-sf-dark-700 transition-colors"
-          title="Minimize"
+          title={t('bottomBar.minimize')}
         >
           <Minus className="w-4 h-4 text-sf-text-secondary" />
         </button>
         <button
           onClick={handleToggleMaximize}
           className="no-drag w-10 h-10 flex items-center justify-center hover:bg-sf-dark-700 transition-colors"
-          title={isRestoreDown ? 'Restore Down' : 'Maximize'}
+          title={isRestoreDown ? t('bottomBar.restoreDown') : t('bottomBar.maximize')}
         >
           {isRestoreDown ? (
             <Copy className="w-3 h-3 text-sf-text-secondary" />
@@ -280,7 +280,7 @@ function TitleBar({
         <button
           onClick={handleCloseWindow}
           className="no-drag w-10 h-10 flex items-center justify-center hover:bg-red-600 transition-colors"
-          title="Close"
+          title={t('common.close')}
         >
           <X className="w-4 h-4 text-sf-text-secondary" />
         </button>

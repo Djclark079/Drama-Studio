@@ -9,6 +9,7 @@ import {
 
 const DEFAULT_LANGUAGES = [
   { code: 'en', name: 'English', file: 'lang_en.json', direction: 'ltr' },
+  { code: 'es', name: 'Español', file: 'lang_es.json', direction: 'ltr' },
   { code: 'ja', name: '日本語', file: 'lang_jp.json', direction: 'ltr' },
 ]
 

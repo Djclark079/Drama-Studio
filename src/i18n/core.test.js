@@ -20,6 +20,28 @@ test('normalizes browser locales and the jp alias', () => {
   assert.equal(normalizeLocale('pt_BR'), 'pt')
 })
 
+test('Spanish regional locales use Español and preserve technical names', () => {
+  const { languages } = JSON.parse(readFileSync(new URL('../../public/lang/languages.json', import.meta.url), 'utf8'))
+  const spanish = languages.find(({ code }) => code === 'es')
+  assert.equal(spanish.name, 'Español')
+  const es = JSON.parse(readFileSync(new URL(`../../public/lang/${spanish.file}`, import.meta.url), 'utf8'))
+  const en = JSON.parse(readFileSync(new URL('../../public/lang/lang_en.json', import.meta.url), 'utf8'))
+  for (const locale of ['es-ES', 'es_MX']) {
+    const language = resolveLanguage(locale, languages)
+    assert.equal(translate({ en, es }, language, 'common.save'), 'Guardar')
+  }
+  const names = /\b(?:Drama Studio(?: Companion)?|ComfyUI(?: Manager)?|Comfy\.org|Comfy Desktop|API|FFmpeg|MCP|GPU|NVIDIA|CUDA|NVENC|Motion Studio|Idea Pad|ACE-Step|Optical Flow|Pexels|YouTube|GitHub|ProRes|WebM|WebVTT|SRT|LUT|VRAM|RTX|OpenAI|TTS-Audio-Suite)(?=s?\b)/g
+  for (const key of leafKeys(en)) {
+    const source = getNestedValueForTest(en, key)
+    const translated = getNestedValueForTest(es, key)
+    assert.ok(translated.trim(), key)
+    assert.deepEqual((translated.match(names) || []).sort(), (source.match(names) || []).sort(), key)
+    if (/^workflowsPanel\.(categories\.|items\.[^.]+\.name$)|^effectsPanel\.catalog\.[^.]+\.presets\./.test(key)) {
+      assert.equal(translated, source, key)
+    }
+  }
+})
+
 test('falls back to English for unavailable languages and missing messages', () => {
   const languages = [{ code: 'en' }, { code: 'ja' }]
   assert.equal(resolveLanguage('fr-FR', languages), 'en')

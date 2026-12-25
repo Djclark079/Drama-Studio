@@ -1,0 +1,2889 @@
+{
+  "common": {
+    "cancel": "Cancelar",
+    "change": "Cambiar",
+    "close": "Cerrar",
+    "custom": "Personalizado",
+    "notSet": "Sin definir",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "settings": "Configuración"
+  },
+  "tabs": {
+    "scenes": "Escenas",
+    "generate": "Generar",
+    "effects": "Efectos",
+    "text": "Texto",
+    "assets": "Recursos",
+    "sfx": "Efectos de sonido",
+    "workflows": "Flujos de trabajo",
+    "settings": "Configuración"
+  },
+  "leftPanel": {
+    "fullHeight": "Ampliar panel a toda la altura",
+    "exitFullHeight": "Restaurar altura del panel",
+    "collapse": "Contraer panel",
+    "expand": "Expandir panel"
+  },
+  "effectsPanel": {
+    "transitionsTab": "Transiciones",
+    "effectsTab": "Efectos",
+    "effectHelp": "Selecciona uno o varios clips en la línea de tiempo y haz clic en un efecto o preajuste para aplicarlo. Ajusta los parámetros en el Inspector.",
+    "clickEffectHelp": "Haz clic para aplicar a los clips seleccionados",
+    "applyPresetHelp": "Aplicar el preajuste «{{preset}}» de {{effect}}",
+    "searchTransitions": "Buscar transiciones…",
+    "applyAt": "Aplicar en",
+    "frameShort": "{{count}}f",
+    "secondsShort": "({{seconds}}s)",
+    "transitionHelp": "Arrastra una transición a un corte o selecciona dos clips contiguos y haz clic en una transición para aplicarla. Selecciona un solo clip para aplicarla al inicio o al final. Después podrás ajustar la duración en el Inspector.",
+    "applyTo": "Aplicar a",
+    "startIn": "Inicio (entrada)",
+    "endOut": "Final (salida)",
+    "transitionSettings": "Configuración de la transición",
+    "betweenClips": "Entre clips",
+    "transitionsTitle": "Transiciones",
+    "dragOrClickSelected": "Arrastra a un corte o haz clic para aplicar a los clips seleccionados",
+    "dragOrClick": "Arrastra a un corte o haz clic para aplicar",
+    "duration": "Duración",
+    "frames": "fotogramas",
+    "zoom": "Zoom",
+    "blur": "Desenfoque",
+    "messages": {
+      "edgeTooShort": "El clip es demasiado corto para aplicar una transición en el extremo.",
+      "edgeAddFailed": "No se pudo añadir la transición en el extremo.",
+      "selectAdjacent": "Selecciona dos clips contiguos de la misma pista para aplicar una transición.",
+      "insufficientHandles": "Falta material en los extremos. Deja más margen al recortar los clips para añadir una transición.",
+      "transitionAddFailed": "No se pudo añadir la transición. Revisa los márgenes de los clips o su solapamiento.",
+      "selectClipsForEffect": "Selecciona uno o varios clips y haz clic en un efecto para aplicarlo.",
+      "presetSuffix": " ({{preset}})",
+      "effectAddedOne": "Se añadió {{effect}}{{preset}} a 1 clip.",
+      "effectAddedMany": "Se añadió {{effect}}{{preset}} a {{count}} clips."
+    },
+    "transitionCategories": {
+      "dissolve": "Fundido",
+      "motion": "Movimiento",
+      "wipe": "Barrido",
+      "shape": "Forma"
+    },
+    "transitions": {
+      "items": {
+        "dissolve": "Fundido cruzado",
+        "fade-black": "Fundido a negro",
+        "fade-white": "Fundido a blanco",
+        "dip-color": "Fundido a color",
+        "flash": "Corte con destello",
+        "wipe-left": "Barrido a la izquierda",
+        "wipe-right": "Barrido a la derecha",
+        "wipe-up": "Barrido hacia arriba",
+        "wipe-down": "Barrido hacia abajo",
+        "slide-left": "Empuje a la izquierda",
+        "slide-right": "Empuje a la derecha",
+        "slide-up": "Empuje hacia arriba",
+        "slide-down": "Empuje hacia abajo",
+        "whip-left": "Paneo rápido a la izquierda",
+        "whip-right": "Paneo rápido a la derecha",
+        "zoom-in": "Acercar",
+        "zoom-out": "Alejar",
+        "cross-zoom": "Zoom cruzado",
+        "iris-open": "Apertura de iris",
+        "iris-close": "Cierre de iris",
+        "diamond": "Rombo",
+        "clock-wipe": "Barrido de reloj",
+        "barn-door-h": "Apertura de puertas",
+        "barn-door-v": "Puertas verticales",
+        "box-in": "Cuadro creciente",
+        "diagonal-tl": "Barrido diagonal ↘",
+        "diagonal-tr": "Barrido diagonal ↙",
+        "blinds-h": "Persianas",
+        "blinds-v": "Persianas verticales",
+        "cover-left": "Deslizamiento a la izquierda",
+        "cover-right": "Deslizamiento a la derecha",
+        "cover-up": "Deslizamiento hacia arriba",
+        "cover-down": "Deslizamiento hacia abajo",
+        "blur": "Fundido con desenfoque"
+      }
+    },
+    "effectGroups": {
+      "motion": "Movimiento",
+      "blur-focus": "Desenfoque y enfoque",
+      "lens-distortion": "Lente y distorsión",
+      "film-color": "Película y color",
+      "analog-glitch": "Analógico y glitch",
+      "framing": "Encuadre"
+    },
+    "catalog": {
+      "glslCameraShake": {
+        "label": "Vibración de cámara",
+        "description": "Vibración de cámara con coordenadas UV en la GPU y variaciones procedurales de posición, rotación, zoom y desenfoque de obturador.",
+        "presets": {
+          "handheld": "Handheld",
+          "runAndGun": "Run & Gun",
+          "impact": "Impact"
+        }
+      },
+      "gaussianBlur": {
+        "label": "Desenfoque gaussiano",
+        "description": "Desenfoque suave y uniforme para cambios de foco de ensueño, ocultar información o desenfocar el fondo.",
+        "presets": {
+          "soft": "Soft",
+          "dream": "Dreamy",
+          "heavy": "Heavy"
+        }
+      },
+      "glslDirectionalBlur": {
+        "label": "Desenfoque direccional",
+        "description": "Desenfoque direccional por GPU para crear estelas de movimiento y acentuar cambios de velocidad.",
+        "presets": {
+          "horizontal": "Horizontal",
+          "vertical": "Vertical",
+          "speedLine": "Speed Line"
+        }
+      },
+      "glslLensBlur": {
+        "label": "Desenfoque de lente",
+        "description": "Desenfoque bokeh poligonal por GPU con resplandor en las luces y una ligera dispersión cromática.",
+        "presets": {
+          "soft": "Soft",
+          "cinematic": "Cinematic",
+          "dream": "Dream Bokeh"
+        }
+      },
+      "glslSharpen": {
+        "label": "Enfoque",
+        "description": "Enfoque con shader de GPU para comparar con el efecto Enfoque estándar.",
+        "presets": {
+          "subtle": "Subtle",
+          "crisp": "Crisp",
+          "strong": "Strong"
+        }
+      },
+      "glslFisheye": {
+        "label": "Ojo de pez",
+        "description": "Distorsión de lente de barril y de cojín por GPU.",
+        "presets": {
+          "subtle": "Subtle",
+          "fisheye": "Fisheye",
+          "wide": "Wide Lens"
+        }
+      },
+      "glslChromaWarp": {
+        "label": "Distorsión cromática",
+        "description": "Aberración cromática radial de tipo espectral con distorsión de barril opcional.",
+        "presets": {
+          "subtle": "Subtle",
+          "prism": "Prism",
+          "warp": "Warped"
+        }
+      },
+      "glslFilmGrain": {
+        "label": "Grano de película",
+        "description": "Grano de película procedural por GPU inspirado en shaders que recrean el grano de distintas emulsiones.",
+        "presets": {
+          "fine5245": "Fine 5245",
+          "vision500t": "5218 500T",
+          "bw": "B&W",
+          "push": "Pushed"
+        }
+      },
+      "glslFilmLook": {
+        "label": "Aspecto de película",
+        "description": "Estilos de color de copia cinematográfica por GPU adaptados de los preajustes de película de Flame.",
+        "presets": {
+          "kodak2395": "Kodak 2395",
+          "agfa1978": "Agfa 1978",
+          "polaroid": "Polaroid",
+          "bw": "B&W"
+        }
+      },
+      "glslFlicker": {
+        "label": "Parpadeo",
+        "description": "Parpadeo animado de la exposición, la saturación y el contraste.",
+        "presets": {
+          "projector": "Projector",
+          "fluorescent": "Fluorescent",
+          "unstable": "Unstable"
+        }
+      },
+      "halation": {
+        "label": "Halación",
+        "description": "Resplandor cálido de tonos rojos y naranjas alrededor de las luces intensas, como la halación de la película.",
+        "presets": {
+          "subtle": "Subtle Film",
+          "print": "Print Glow",
+          "neonBleed": "Neon Bleed"
+        }
+      },
+      "glow": {
+        "label": "Resplandor",
+        "description": "Difusión suave o bloom. El umbral determina qué niveles de brillo generan resplandor.",
+        "presets": {
+          "dreamy": "Dreamy Diffusion",
+          "soft": "Soft Glow",
+          "bloom": "Bloom",
+          "neon": "Neon"
+        }
+      },
+      "glslVhsLook": {
+        "label": "Aspecto VHS",
+        "description": "Ondulación de cinta VHS, líneas de barrido, difusión de color y tinte analógico por GPU.",
+        "presets": {
+          "clean": "Clean Tape",
+          "analog": "Analog",
+          "damaged": "Damaged"
+        }
+      },
+      "glslDigitalGlitch": {
+        "label": "Glitch digital",
+        "description": "Glitch digital por GPU con franjas horizontales, separación RGB, ruido de bloques y ráfagas de líneas de barrido.",
+        "presets": {
+          "signalHit": "Signal Hit",
+          "datamosh": "Datamosh",
+          "corrupt": "Corrupt"
+        }
+      },
+      "letterbox": {
+        "label": "Franjas negras",
+        "description": "Recorta la imagen con franjas negras para obtener la relación de aspecto cinematográfica elegida.",
+        "presets": {
+          "cinemascope": "Cinemascope 2.39",
+          "anamorphic": "Anamorphic 2.35",
+          "widescreen": "Widescreen 1.85",
+          "academy": "Academy 1.37",
+          "square": "Square 1:1",
+          "vertical": "Vertical 9:16"
+        }
+      },
+      "glslVignette": {
+        "label": "Viñeta",
+        "description": "Viñeta con shader de GPU y los mismos controles básicos que la versión estándar.",
+        "presets": {
+          "soft": "Soft",
+          "cinematic": "Cinematic",
+          "tunnel": "Tunnel"
+        }
+      }
+    }
+  },
+  "export": {
+    "subtitles": {
+      "title": "Subtítulos",
+      "format": "Archivo de subtítulos",
+      "none": "No guardar archivo de subtítulos",
+      "srt": "SRT (.srt) para YouTube, Vimeo y la mayoría de los reproductores",
+      "vtt": "WebVTT (.vtt) para sitios y reproductores web",
+      "both": "SRT y WebVTT",
+      "languages": "Idiomas",
+      "languagesActive": "Solo el idioma visible ({{language}})",
+      "languagesAll": "Todos los idiomas ({{count}} archivos por formato)",
+      "help": "{{count}} líneas de subtítulos. El archivo se guarda junto al video con el mismo nombre y abarca el intervalo exportado. Los subtítulos también quedan incrustados en la imagen.",
+      "noCaptions": "Esta línea de tiempo aún no tiene subtítulos. Añádelos desde la barra de herramientas de la línea de tiempo (Subtítulos) y guárdalos aquí como archivo de subtítulos.",
+      "saveOnly": "Guardar solo subtítulos…",
+      "saved": "Archivos guardados: {{files}}",
+      "failed": "No se pudo guardar el archivo de subtítulos."
+    },
+    "readiness": {
+      "checking": "Verificando…",
+      "stale": "Hace falta actualizar",
+      "warningCount": "{{count}} avisos",
+      "optional": "Opcional",
+      "title": "Antes de exportar",
+      "help": "Revisa la disponibilidad de los archivos de origen, los metadatos de la caché de Optical Flow y los posibles huecos de imagen o audio en este intervalo. Los avisos son informativos. Se permiten los negros y silencios intencionales.",
+      "refresh": "Actualizar comprobaciones",
+      "check": "Comprobar este intervalo",
+      "cancel": "Cancelar comprobación",
+      "staleHelp": "Cambió la línea de tiempo, la información de origen o la configuración de exportación. Actualiza para comprobar el intervalo actual.",
+      "failed": "No se pudo completar la comprobación. Inténtalo de nuevo. Los archivos multimedia y los datos del proyecto siguen intactos.",
+      "noWarnings": "No se detectaron problemas en estas comprobaciones.",
+      "warnings": "Avisos previos a la exportación",
+      "inspect": "Inspeccionar",
+      "limitations": "Solo se comprueban la disponibilidad y la línea de tiempo. Esta comprobación no prueba la decodificación ni el renderizado. Durante la exportación se validan los cambios de origen y las huellas de la caché. Actualiza después de mover archivos. Las comprobaciones de seguridad siguen activas.",
+      "warning": {
+        "invalid-range": {
+          "title": "Elige un intervalo de exportación",
+          "detail": "El intervalo seleccionado no tiene duración."
+        },
+        "missing-asset": {
+          "title": "Falta el registro multimedia",
+          "detail": "«{{name}}» hace referencia a un recurso que ya no está en este proyecto."
+        },
+        "missing-location": {
+          "title": "Falta la ubicación del archivo multimedia",
+          "detail": "«{{name}}» no tiene ninguna ubicación de archivo ni URL registrada."
+        },
+        "media-unverified": {
+          "title": "No se pudieron comprobar algunos recursos",
+          "detail": "No se pudo verificar la disponibilidad del archivo «{{name}}». Los recursos remotos o del navegador deben validarse al exportar."
+        },
+        "missing-source": {
+          "title": "Archivo de origen no disponible",
+          "detail": "No se encontró el archivo de origen registrado de «{{name}}» o no se puede acceder a él. Vuelve a vincularlo en el Editor si es necesario."
+        },
+        "missing-proxy-source": {
+          "title": "Archivo original no disponible",
+          "detail": "No se encontró el original de «{{name}}» o no se puede acceder a él. Puede que aún haya un proxy de revisión. Verifica el original antes de la entrega final."
+        },
+        "missing-mask": {
+          "title": "Recurso de máscara no disponible",
+          "detail": "No se encontró un archivo de máscara usado por «{{name}}» o no se puede acceder a él."
+        },
+        "optical-unready": {
+          "title": "Revisa Optical Flow",
+          "detail": "La caché de «{{name}}» no está disponible o ya no cubre esta edición. Revisa Optical Flow en el Inspector."
+        },
+        "optical-path": {
+          "title": "Ubicación de Optical Flow no válida",
+          "detail": "La ubicación de la caché de «{{name}}» no es una ruta relativa al proyecto compatible. Vuelve a generarla en el Inspector."
+        },
+        "optical-unsaved": {
+          "title": "Optical Flow requiere un proyecto guardado",
+          "detail": "Guarda el proyecto y revisa la caché de «{{name}}» en el Inspector."
+        },
+        "optical-signature": {
+          "title": "Origen de Optical Flow sin verificar",
+          "detail": "La caché de «{{name}}» no tiene huella del archivo de origen. Para exportar necesitas una caché válida generada a partir del origen actual."
+        },
+        "missing-optical": {
+          "title": "Archivo de Optical Flow no disponible",
+          "detail": "No se encontró el archivo de caché de «{{name}}» o no se puede acceder a él. Vuelve a generarlo en el Inspector."
+        },
+        "file-unverified": {
+          "title": "No se pudo verificar la disponibilidad del archivo",
+          "detail": "No se pudo comprobar el archivo registrado de «{{name}}». Los archivos multimedia siguen intactos."
+        },
+        "picture-gap": {
+          "title": "Posible hueco de imagen",
+          "detail": "Ningún clip de imagen activo cubre este intervalo. El negro o la transparencia pueden ser intencionales."
+        },
+        "picture-tail": {
+          "title": "Posible final en blanco",
+          "detail": "Ningún clip de imagen activo cubre el final de este intervalo de exportación. El negro o la transparencia pueden ser intencionales."
+        },
+        "no-audio": {
+          "title": "No hay clips de audio activos en este intervalo",
+          "detail": "Se pidió audio, pero no se encontraron clips de audio activos y audibles. El silencio puede ser intencional."
+        },
+        "master-muted": {
+          "title": "Audio principal silenciado",
+          "detail": "El volumen principal está a cero. Se pidió audio, pero el resultado será silencioso."
+        },
+        "compound-unverified": {
+          "title": "No se pudo comprobar el clip compuesto",
+          "detail": "«{{name}}» contiene elementos o ajustes de tiempo incompatibles en el clip compuesto. Revísalo en el Editor antes de exportar."
+        }
+      }
+    },
+    "overview": {
+      "regionLabel": "Resumen de la línea de tiempo de exportación",
+      "title": "Resumen de la línea de tiempo",
+      "readOnly": "Solo lectura",
+      "fullTimeline": "Toda la línea de tiempo",
+      "inOut": "Entrada / Salida",
+      "audioTrack": "Audio {{number}}",
+      "videoTrack": "Video {{number}}",
+      "audioClip": "Clip de audio",
+      "clip": "Clip",
+      "timecodeHint": "El código de tiempo usa numeración non-drop-frame.",
+      "frameRate": "{{fps}} fps",
+      "muted": "Silenciado",
+      "hidden": "Oculto",
+      "excludedBySolo": "Excluido por el modo solo",
+      "inactive": "Inactivo",
+      "empty": "Esta línea de tiempo no contiene clips",
+      "startBoundary": "Primer fotograma del intervalo de exportación",
+      "endBoundary": "El límite de salida es exclusivo. Ese fotograma no se exporta.",
+      "scrubLabel": "Recorrer la vista previa de exportación",
+      "scrubValue": "{{timecode}} a {{fps}} fotogramas por segundo, non-drop-frame"
+    },
+    "deliveryPresets": {
+      "title": "Preajustes de entrega",
+      "more": "Más preajustes",
+      "customHelp": "Ajusta las opciones de abajo o elige un preajuste como punto de partida.",
+      "hdLimit": "Límite de YouTube HD",
+      "uhdLimit": "Límite de YouTube 4K",
+      "sizeHelp": "Ajusta la imagen a HD o 4K y conserva la orientación de la línea de tiempo. Las resoluciones menores no se amplían.",
+      "items": {
+        "youtube-1080p": {
+          "label": "YouTube 1080p",
+          "detail": "Hasta HD · MP4",
+          "summary": "Video H.264 para subir en HD como máximo. Conserva la relación de aspecto y los FPS del proyecto sin ampliar la imagen."
+        },
+        "youtube-4k": {
+          "label": "YouTube 4K",
+          "detail": "Hasta 4K · MP4",
+          "summary": "Video H.264 para subir en 4K como máximo. Conserva la relación de aspecto y los FPS del proyecto sin ampliar la imagen."
+        },
+        "h264-master": {
+          "label": "H.264 Master",
+          "detail": "MP4 de alta calidad",
+          "summary": "H.264 de alta calidad al tamaño del proyecto, con CRF 16 y archivos de origen."
+        },
+        "prores-master": {
+          "label": "ProRes Master",
+          "detail": "ProRes HQ · MOV",
+          "summary": "Archivo MOV ProRes HQ de gran tamaño, optimizado para edición y con la resolución del proyecto."
+        },
+        "review-copy": {
+          "label": "Copia de revisión",
+          "detail": "Archivo pequeño para compartir rápido",
+          "summary": "MP4 de revisión a media resolución. Usa los proxies disponibles para acelerar el renderizado."
+        }
+      }
+    },
+    "workspace": {
+      "preview": "Vista previa de la línea de tiempo",
+      "previewHelp": "Revisa el montaje con la configuración de la línea de tiempo. La resolución, la codificación y los ajustes de audio de exportación se aplican al renderizar.",
+      "hideQueue": "Ocultar cola",
+      "resizeSettings": "Cambiar tamaño del panel de exportación",
+      "resizeQueue": "Cambiar tamaño de la cola de exportación",
+      "resizePanelHelp": "Arrastra para cambiar el tamaño. Haz doble clic o pulsa Enter para restablecerlo. Ajusta el ancho con las flechas y mantén pulsada Shift para hacer cambios mayores.",
+      "showQueue": "Mostrar cola",
+      "customPreset": "Configuración personalizada",
+      "width": "Ancho",
+      "height": "Alto",
+      "audioSettings": "Configuración de audio",
+      "advancedEncoding": "Codificación avanzada",
+      "encodingPerformance": "Codificación y rendimiento",
+      "handoff": "Enviar a otro editor",
+      "duration": "Duración",
+      "missingMarks": "Define los puntos de entrada y salida en el editor para usar ese intervalo.",
+      "missingMarksFallback": "Faltan los puntos de entrada y salida. Se exportará toda la línea de tiempo.",
+      "collapsedMarks": "La entrada y la salida coinciden. Marca posiciones distintas en el editor o elige Toda la línea de tiempo.",
+      "queueHelp": "Al iniciarse, cada tarea usa la línea de tiempo y los puntos de entrada y salida actuales. La ubicación se elige al exportar.",
+      "pauseAfterCurrent": "Pausar tras la tarea actual",
+      "clearQueue": "Vaciar cola",
+      "exportNow": "Exportar ahora",
+      "status": {
+        "queued": "En cola",
+        "rendering": "Renderizando",
+        "completed": "Completado",
+        "failed": "Error",
+        "stopped": "Detenido"
+      }
+    },
+    "title": "Exportar",
+    "headerReady": "Cola y configuración listas",
+    "ready": "Listo para exportar",
+    "settings": "Configuración de exportación",
+    "savedForProject": "Guardado para este proyecto",
+    "presets": "Preajustes de exportación",
+    "presetsHelp": "Los preajustes solo cambian la configuración de renderizado. Se conservan el nombre de archivo y el intervalo.",
+    "reset": "Restablecer valores",
+    "resetHelp": "Restablecer la configuración de exportación predeterminada de Drama Studio",
+    "presetSummaries": {
+      "balanced-mp4": "Exportación habitual de buena calidad en H.264 al tamaño del proyecto.",
+      "fast-nvenc": "Entrega rápida en H.264 para sistemas NVIDIA.",
+      "proxy-review": "Archivo de revisión rápida con proxies a media resolución.",
+      "small-h265": "MP4 más pequeño para compartir, con decodificación más lenta.",
+      "prores-hq": "Máster MOV de gran tamaño optimizado para edición."
+    },
+    "filename": "Nombre de archivo",
+    "format": "Formato",
+    "formatAudio": "Solo audio (WAV/MP3/M4A)",
+    "formatPngSequence": "Secuencia de imágenes PNG",
+    "formatGif": "GIF animado",
+    "range": "Intervalo",
+    "rangeFull": "Toda la línea de tiempo",
+    "rangeInOut": "Intervalo de entrada y salida",
+    "outputLocationHelp": "Se elegirá la ubicación de salida al iniciar la exportación.",
+    "pngOutputLocationHelp": "Elige una carpeta principal al iniciar la exportación. Drama Studio creará {{name}}_png con fotogramas llamados {{name}}_000001.png y así sucesivamente.",
+    "render": "Renderizar",
+    "singleClip": "Un solo clip",
+    "individualClips": "Clips individuales",
+    "individualSoon": "La exportación de clips individuales estará disponible próximamente",
+    "video": "Video",
+    "imageSequence": "Secuencia de imágenes",
+    "imageSequenceHelp": "Exporta un PNG numerado sin pérdida por cada fotograma renderizado de la línea de tiempo. Las secuencias de imágenes no incluyen audio.",
+    "animatedGif": "GIF animado",
+    "gifHelp": "Crea un GIF opaco en bucle, sin audio y con una paleta optimizada de 256 colores. Puedes ajustar la resolución y los fotogramas por segundo. Para compartirlo, se recomiendan 15 fps y 720p o menos.",
+    "transparentBackground": "Fondo transparente",
+    "transparentBackgroundHelp": "Conserva las áreas vacías y los recursos con canal alfa. Disponible para WebM y ProRes 4444.",
+    "transparentBackgroundFormats": "Elige WebM o ProRes para conservar la transparencia.",
+    "useHardware": "Usar {{hardware}}",
+    "hardwareEncoding": "Codificación por hardware",
+    "fastPipe": "Canal rápido de FFmpeg",
+    "fastPipeHelp": "Enviar los fotogramas renderizados directamente a FFmpeg sin guardarlos antes como PNG",
+    "fastPipeShortHelp": "Evita crear archivos PNG por fotograma al exportar",
+    "rtxUpscale": "Reescalado a 4K con NVIDIA RTX",
+    "rtxAfterRender": "Se ejecuta después del renderizado normal. Objetivo:",
+    "quality": "Calidad",
+    "checkSetup": "Revisar configuración",
+    "installRtx": "Instalar el entorno de ejecución de RTX",
+    "videoCodec": "Códec de video",
+    "proresProfile": "Perfil de ProRes",
+    "encoderPreset": "Preajuste del codificador",
+    "nvencPreset": "Preajuste de NVENC",
+    "qualityMode": "Modo de calidad",
+    "bitrate": "Tasa de bits (kbps)",
+    "keyframes": "Fotogramas clave",
+    "keyframeInterval": "Intervalo entre fotogramas clave",
+    "resolution": "Resolución",
+    "projectSettings": "Configuración del proyecto",
+    "resolutionHalf": "Mitad de la resolución de la línea de tiempo",
+    "resolutionThird": "Un tercio de la resolución de la línea de tiempo",
+    "resolutionQuarter": "Un cuarto de la resolución de la línea de tiempo",
+    "custom": "Personalizar…",
+    "output": "Salida",
+    "customSize": "Tamaño personalizado",
+    "evenPixelsHelp": "Los valores se redondean a un número par de píxeles para los codificadores de video.",
+    "frameRate": "Fotogramas por segundo",
+    "useProxies": "Usar proxies de video",
+    "proxiesHelp": "Cuando están disponibles, se usan proxies de baja resolución para exportar borradores más rápido.",
+    "proxyReady": "Listos: {{ready}}/{{total}}.",
+    "audio": "Audio",
+    "audioOnlyHelp": "Exporta solo la mezcla del programa, incluido el volumen, el panorama, los fundidos y el modo solo de cada pista. No se renderiza el video.",
+    "includeAudio": "Incluir audio",
+    "audioCodec": "Códec de audio",
+    "audioBitrate": "Tasa de bits de audio (kbps)",
+    "sampleRate": "Frecuencia de muestreo",
+    "channels": "Canales",
+    "normalizeLoudness": "Normalizar sonoridad",
+    "loudnessTarget": "Sonoridad objetivo",
+    "loudnessHelp": "Sonoridad EBU R128, true peak de -1.5 dB.",
+    "measuring": "Midiendo…",
+    "measureLoudness": "Medir sonoridad de la línea de tiempo",
+    "approximateMix": "mezcla aproximada antes de exportar.",
+    "audioDisabled": "El audio está desactivado para esta exportación.",
+    "addToQueue": "Añadir a la cola",
+    "exporting": "Exportando…",
+    "exportingPngs": "Exportando archivos PNG…",
+    "exportingGif": "Exportando GIF…",
+    "queueRunning": "Cola en ejecución",
+    "startExport": "Iniciar exportación",
+    "exportPngSequence": "Exportar secuencia PNG",
+    "exportGif": "Exportar GIF animado",
+    "stop": "Detener",
+    "eta": "ETA",
+    "renderSpeed": "Velocidad de renderizado",
+    "savedTo": "Guardado en",
+    "savedPngSequenceTo": "Secuencia de imágenes PNG guardada en",
+    "pngFrameCount": "Fotogramas PNG: {{count}}",
+    "encoder": "Codificador",
+    "performanceHints": "Consejos de rendimiento",
+    "queue": "Cola de exportación",
+    "pausingAfterCurrent": "Pausa al terminar la tarea actual…",
+    "running": "En ejecución",
+    "paused": "En pausa",
+    "idle": "En espera",
+    "itemCount": "{{count}} elementos",
+    "startQueue": "Iniciar cola",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "noQueued": "Aún no hay exportaciones en cola",
+    "removeFromQueue": "Quitar de la cola",
+    "hardwareChecking": "Comprobando si FFmpeg admite codificación por hardware…",
+    "detectedGpu": "GPU detectada",
+    "ffmpegEnvironment": "FFmpeg del entorno",
+    "ffmpegCustom": "FFmpeg personalizado",
+    "ffmpegBundled": "FFmpeg incluido",
+    "hardwareUnavailable": "No se detectó {{hardware}} en FFmpeg. La codificación por hardware no estará disponible.",
+    "hardwareReadySwitch": "{{hardware}} está listo para exportar MP4 H.264/H.265. Cambia de WebM/VP9 a uno de esos formatos para usarlo.",
+    "hardwareReadyProres": "{{hardware}} está listo para exportar MP4 H.264/H.265. ProRes siempre usa codificación por software.",
+    "hardwareReadyCodec": "{{hardware}} está listo para acelerar las exportaciones en {{codec}}.",
+    "codecUnavailable": "Se detectó {{hardware}}, pero el códec actual no está disponible en esta versión de FFmpeg.",
+    "expectedEncoder": "Codificador esperado",
+    "hints": {
+      "4k": "Exportar en 4K consume muchos recursos. Para las vistas previas, usa proxies o reduce la resolución.",
+      "rtx": "RTX 4K se ejecuta después del renderizado normal y transmite los fotogramas de uno en uno para limitar el uso de memoria.",
+      "transparent": "La exportación con transparencia usa un codificador por software compatible con el canal alfa y puede tardar más que MP4.",
+      "pngDiskSpace": "Las secuencias de imágenes PNG crean un archivo sin pérdida por fotograma y pueden ocupar mucho espacio en disco.",
+      "pngNoAudio": "Las secuencias de imágenes PNG no contienen audio.",
+      "gifPalette": "El GIF usa una paleta global optimizada de 256 colores y se reproduce en bucle continuo.",
+      "gifNoAudio": "Los archivos GIF animados no contienen audio.",
+      "gifSize": "El tamaño del GIF aumenta rápidamente por encima de 15 fps o 720p. Reduce los fotogramas por segundo o la resolución para compartirlo con más facilidad.",
+      "proxyCount": "La exportación con proxies usará los proxies de video disponibles ({{ready}}/{{total}}).",
+      "proxyMissing": "La exportación con proxies está activada, pero no hay ninguno listo. Se usarán los originales.",
+      "60fps": "Exportar a 60 fps duplica la cantidad de fotogramas que se procesan. Reduce los FPS para acelerar el renderizado.",
+      "nvenc": "Activa NVIDIA NVENC para acelerar las exportaciones H.264/H.265 en GPU NVIDIA compatibles.",
+      "nvencMissing": "No se detectó NVENC en tu versión de FFmpeg. La codificación por GPU no estará disponible.",
+      "vp9": "La codificación VP9/WebM es más lenta que H.264/H.265.",
+      "fastPipe": "El canal rápido de FFmpeg evita guardar los fotogramas PNG antes de codificar.",
+      "enableFastPipe": "Activa el canal rápido de FFmpeg para evitar crear archivos PNG por fotograma.",
+      "text": "El texto superpuesto requiere más trabajo de composición y alarga el renderizado.",
+      "transitions": "Las transiciones requieren combinar dos fotogramas y aumentan el tiempo de exportación.",
+      "audio": "La mezcla de audio se procesa fuera de tiempo real. Las líneas de tiempo largas tardan más en exportarse."
+    }
+  },
+  "topTabs": {
+    "advanced": "Avanzado",
+    "advancedTitle": "Avanzado: editor de nodos de ComfyUI para crear tus propios flujos de trabajo",
+    "navigation": "Modos del espacio de trabajo",
+    "editor": "Editor",
+    "generate": "Generar",
+    "stock": "Banco multimedia",
+    "discover": "Descubrir",
+    "export": "Exportar",
+    "idea-pad": "Idea Pad",
+    "motion": "Motion Studio"
+  },
+  "titleBar": {
+    "statusGroup": "Estado del proyecto y de la conexión",
+    "learnAi": "Aprende a generar contenido con AI",
+    "learnAiShort": "Aprende AI",
+    "learnAiTitle": "Aprende a generar contenido con AI (enlace de un socio, se abre en el navegador)"
+  },
+  "bottomBar": {
+    "restoreDown": "Restaurar ventana",
+    "promptLibrary": "Biblioteca de prompts",
+    "searchActions": "Buscar acciones…",
+    "helpCenter": "Centro de ayuda",
+    "whatsNew": "Novedades",
+    "setupDoctor": "Revisar mi configuración",
+    "guidedTour": "Visita guiada",
+    "saveProject": "Guardar proyecto",
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "untitled": "Sin título",
+    "leave": "Salir",
+    "gettingStarted": "Primeros pasos",
+    "minimize": "Minimizar",
+    "maximize": "Maximizar",
+    "projectSelection": "Selección de proyecto"
+  },
+  "inspector": {
+    "title": "Inspector",
+    "empty": {
+      "title": "Sin selección",
+      "help": "Selecciona un clip o una transición en la línea de tiempo para editar sus propiedades"
+    },
+    "panel": {
+      "unavailableFullHeight": "No disponible mientras el panel izquierdo ocupe toda la altura",
+      "contract": "Restaurar altura del panel",
+      "fullHeight": "Ampliar panel a toda la altura",
+      "collapse": "Contraer panel",
+      "expand": "Expandir panel"
+    }
+  },
+  "welcome": {
+    "unknownDate": "Fecha desconocida",
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "daysAgo": "Hace {{count}} días",
+    "tagline": "Genera planos · Edita secuencias · Cuenta historias",
+    "setupHint": "Guía de configuración: ComfyUI, claves de API y flujos de trabajo",
+    "openingMedia": "Abriendo archivos multimedia del proyecto",
+    "preparingMedia": "Preparando archivos multimedia…",
+    "duplicate": "Duplicar proyecto y abrir la copia",
+    "duplicateLocal": "Para duplicar el proyecto se necesita una carpeta local",
+    "removeHint": "Eliminar proyecto o quitarlo de la lista",
+    "deleteTitle": "¿Eliminar el proyecto?",
+    "deleteQuestion": "¿Qué quieres hacer con «{{project}}»?",
+    "remove": "Quitar de la lista",
+    "removeHelp": "Solo oculta el proyecto en la pantalla de selección.",
+    "trash": "Mover a la papelera",
+    "trashHelp": "Mueve toda la carpeta del proyecto, incluidos los recursos, los renderizados, los guardados automáticos y los archivos de caché.",
+    "moving": "Moviendo…",
+    "missingPath": "No se conoce la ruta de la carpeta de este proyecto. Solo puedes quitarlo de la lista.",
+    "desktopOnly": "Solo puedes mover la carpeta del proyecto a la papelera desde la aplicación de escritorio.",
+    "trashFailed": "No se pudo mover la carpeta del proyecto a la papelera.",
+    "tour": "Recorrido",
+    "tourHelp": "Un breve recorrido por las pantallas principales",
+    "browserUnsupported": "Navegador incompatible",
+    "browserUnsupportedHelp": "Drama Studio necesita la API File System Access. Usa Google Chrome o Microsoft Edge.",
+    "setupWorkspace": "Configura tu espacio de trabajo",
+    "setupWorkspaceHelp": "Elige una carpeta para guardar tus proyectos y archivos multimedia de Drama Studio. Cada proyecto tendrá su propia subcarpeta con todos los recursos y archivos importados organizados.",
+    "currentLocation": "Ubicación actual:",
+    "chooseProjectsFolder": "Elegir carpeta de proyectos",
+    "changeLater": "Puedes cambiarla más adelante en Configuración",
+    "openLatestAutosave": "Abrir el último guardado automático",
+    "openLatestAutosaveFor": "Abrir el último guardado automático de {{project}}",
+    "openProject": "Abrir proyecto",
+    "newProject": "Nuevo proyecto",
+    "discover": "Ver",
+    "discoverHelp": "Videotutoriales y proyectos creados con Drama Studio. También en Ayuda › Ver.",
+    "discoverLoading": "Cargando Descubrir…",
+    "selectProject": "Selecciona un proyecto",
+    "noRecentProjects": "No hay proyectos recientes",
+    "createFirstProject": "Crea tu primer proyecto para empezar",
+    "projectsSavedTo": "Los proyectos y archivos multimedia se guardan en:",
+    "gridView": "Vista de cuadrícula",
+    "listView": "Vista de lista",
+    "dismiss": "Descartar"
+  },
+  "discover": {
+    "title": "Ver",
+    "subtitle": "Descubre lo que otros crean con Drama Studio y aprende cómo lo hacen.",
+    "visibilityHint": "Puedes ocultar la pestaña Descubrir en cualquier momento en Configuración → Apariencia.",
+    "tabs": {
+      "featured": "Destacados",
+      "showcase": "Hecho con Drama Studio",
+      "tutorials": "Tutoriales"
+    },
+    "sections": {
+      "featured": "Destacados",
+      "featuredDescription": "Una selección de obras destacadas de la comunidad y lecciones prácticas.",
+      "showcase": "Hecho con Drama Studio",
+      "showcaseDescription": "Videos creados o editados por la comunidad de Drama Studio.",
+      "tutorials": "Tutoriales",
+      "tutorialsDescription": "Aprende a usar Drama Studio con guías prácticas paso a paso."
+    },
+    "actions": {
+      "watch": "Ver {{title}}",
+      "openYouTube": "Abrir en YouTube",
+      "submit": "Enviar un video de YouTube",
+      "retry": "Reintentar",
+      "close": "Cerrar"
+    },
+    "labels": {
+      "by": "Por {{creator}}"
+    },
+    "player": {
+      "title": "Video de YouTube: {{title}}",
+      "privacy": "YouTube proporciona las miniaturas. Drama Studio solo carga el reproductor cuando decides ver un video."
+    },
+    "states": {
+      "loading": "Cargando Descubrir…",
+      "offline": "Se muestra el contenido guardado de Descubrir. Es posible que aparezcan videos nuevos cuando vuelvas a conectarte.",
+      "error": "No se pudo cargar Descubrir en este momento.",
+      "empty": "Esta sección aún está vacía."
+    },
+    "submit": {
+      "title": "Envía tu trabajo",
+      "body": "Comparte un video de YouTube hecho con Drama Studio. Revisamos cada envío antes de destacarlo.",
+      "youtubeUrl": "URL de YouTube",
+      "youtubePlaceholder": "https://www.youtube.com/watch?v=...",
+      "creator": "Nombre del creador o nombre público",
+      "creatorPlaceholder": "¿Qué nombre quieres que aparezca en los créditos?",
+      "category": "Categoría",
+      "categories": {
+        "musicVideo": "Video musical",
+        "podcast": "Podcast",
+        "shortFilm": "Cortometraje",
+        "social": "Video para redes sociales",
+        "ad": "Anuncio",
+        "animation": "Animación",
+        "other": "Otro"
+      },
+      "description": "¿Cómo usaste Drama Studio?",
+      "descriptionPlaceholder": "Cuéntanos brevemente qué partes del proyecto creaste o editaste en Drama Studio.",
+      "email": "Correo de contacto",
+      "emailPlaceholder": "you@example.com",
+      "rights": "Soy titular de esta obra o tengo la autorización necesaria para enviarla y compartirla.",
+      "featurePermission": "Drama Studio puede destacar el título, la miniatura, el enlace, la descripción y los créditos del video.",
+      "reviewNote": "Los envíos pasan a una cola privada de moderación y nunca se publican automáticamente.",
+      "requiredFields": "Completa los campos de video, creador, descripción y contacto.",
+      "permissionsRequired": "Confirma ambos permisos antes de enviar.",
+      "invalidYouTube": "Introduce una URL válida de un video de YouTube.",
+      "tooLong": "Acorta la descripción e inténtalo de nuevo.",
+      "sendFailed": "No se pudo enviar la propuesta. Inténtalo más tarde.",
+      "submitting": "Enviando…",
+      "submit": "Enviar a revisión",
+      "successTitle": "Enviado a revisión",
+      "successBody": "Gracias. El equipo de Drama Studio revisará tu propuesta. No se publicará automáticamente.",
+      "submitAnother": "Enviar otra propuesta"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "categories": "Categorías",
+    "pickArea": "Elige la sección que quieres configurar.",
+    "saveSettings": "Guardar configuración",
+    "saveHelp": "Algunos cambios se guardan al hacerlos. Pulsa Guardar configuración para guardar las preferencias compartidas y los atajos.",
+    "saveHelpWorkflow": "Los flujos de trabajo se instalan en el panel superior. Guardar configuración solo guarda las preferencias compartidas y los atajos.",
+    "languageLabel": "Idioma de la interfaz",
+    "languageHelp": "Elige el idioma de Drama Studio. El cambio se aplica de inmediato.",
+    "fallbackHelp": "Los textos sin traducir se muestran en inglés.",
+    "sections": {
+      "storage": {
+        "title": "Proyectos y almacenamiento",
+        "description": "Elige dónde guardar los proyectos y configura el guardado automático."
+      },
+      "stock": {
+        "title": "Banco multimedia",
+        "description": "Claves de Pexels, Unsplash y Pixabay. Openverse, Wikimedia Commons y NASA no requieren clave."
+      },
+      "connection": {
+        "title": "Conexión con ComfyUI",
+        "description": "Configura la dirección local de ComfyUI, la clave de API de socio y la visibilidad de la pestaña Avanzado."
+      },
+      "agents": {
+        "title": "Agentes (MCP)",
+        "description": "Conecta Claude, Codex, Cursor u otros clientes MCP al proyecto abierto."
+      },
+      "browser": {
+        "title": "Navegador",
+        "description": "Autoriza Drama Studio Companion en Chrome o Edge y elimina los navegadores que ya no uses."
+      },
+      "launcher": {
+        "title": "Iniciador de ComfyUI",
+        "description": "Permite que Drama Studio inicie, detenga y reinicie el proceso local de ComfyUI."
+      },
+      "paths": {
+        "title": "Rutas de archivos",
+        "description": "Revisa las rutas de salida y de los flujos de trabajo."
+      },
+      "workflow-setup": {
+        "title": "Configuración de flujos de trabajo",
+        "description": "Analiza flujos de trabajo, revisa las dependencias que faltan e instala modelos o paquetes de nodos seleccionados."
+      },
+      "language": {
+        "title": "Idioma",
+        "description": "Elige el idioma de la interfaz de Drama Studio."
+      },
+      "appearance": {
+        "title": "Apariencia",
+        "description": "Personaliza el tema y la navegación del espacio de trabajo de Drama Studio."
+      },
+      "notifications": {
+        "title": "Notificaciones",
+        "description": "Configura los sonidos de finalización y los avisos de la aplicación."
+      },
+      "hotkeys": {
+        "title": "Atajos de teclado",
+        "description": "Personaliza los atajos del editor y aplica esquemas de teclado conocidos."
+      },
+      "project": {
+        "title": "Valores para nuevos proyectos",
+        "description": "Define la resolución y los fotogramas por segundo de los nuevos proyectos."
+      },
+      "updates": {
+        "title": "Actualizaciones",
+        "description": "Consulta tu versión, busca una nueva y elige si las actualizaciones se descargan automáticamente."
+      },
+      "feedback": {
+        "title": "Enviar comentarios",
+        "description": "Informa de un error o comparte una idea con el equipo."
+      }
+    },
+    "storage": {
+      "projectsLocation": "Ubicación de los proyectos",
+      "projectsLocationHelp": "Dónde se crean los nuevos proyectos",
+      "currentProject": "Proyecto actual",
+      "projectSummary": "{{width}}×{{height}} a {{fps}} fps",
+      "closeProject": "Cerrar proyecto",
+      "autoSave": "Guardado automático",
+      "autoSaveHelp": "Guarda el proyecto automáticamente mientras trabajas",
+      "autoSaveInterval": "Guardar cada",
+      "autoSaveIntervalHelp": "Solo se guarda si hay cambios en el proyecto.",
+      "reopenLastProject": "Reabrir el último proyecto al iniciar",
+      "reopenLastProjectHelp": "Si se desactiva, Drama Studio muestra el selector de proyectos al iniciar.",
+      "showHero": "Mostrar imagen de fondo en el selector de proyectos",
+      "showHeroHelp": "Imagen cinematográfica en la parte superior del selector de proyectos. Desactívala para simplificar la vista.",
+      "cache": {
+        "title": "Caché de reproducción de video",
+        "description": "Vuelve a crear archivos optimizados para editar los videos del panel Recursos de este proyecto. Los originales se conservan intactos.",
+        "ready": "Listos: {{ready}}/{{total}}",
+        "encoding": "En codificación: {{count}}",
+        "failed": "Con errores: {{count}}",
+        "unavailable": "No disponibles: {{count}}",
+        "rebuild": "Regenerar caché de video",
+        "rebuilding": "Regenerando…",
+        "confirmOne": "¿Regenerar la caché de reproducción de 1 video de este proyecto?",
+        "confirmMany": "¿Regenerar la caché de reproducción de {{count}} videos de este proyecto?",
+        "confirmHelp": "Esto puede tardar en proyectos grandes. Puedes seguir editando mientras se usa el video original de cada recurso.",
+        "startRebuild": "Iniciar regeneración",
+        "preparing": "Preparando la caché de video…",
+        "rebuildCompleteOne": "Se regeneró la caché de reproducción de 1 video{{failed}}.",
+        "rebuildCompleteMany": "Se regeneró la caché de reproducción de {{encoded}} videos{{failed}}.",
+        "failedSuffix": ", errores: {{count}}",
+        "rebuildFailed": "No se pudo regenerar la caché de reproducción."
+      }
+    },
+    "connection": {
+      "localPort": "Puerto local de ComfyUI",
+      "localOnlyHelp": "Modo exclusivamente local. Esta versión desactiva el acceso a ComfyUI remoto o por LAN.",
+      "reset": "Restablecer",
+      "test": "Probar",
+      "cloudKeyTitle": "Flujos de trabajo en la nube · Clave de API de Comfy.org",
+      "cloudKeyHelp": "Activa {{count}} flujos de trabajo iniciales que se renderizan en la nube (Grok, Kling, Vidu, Nano Banana, Seedream). Una sola clave sirve para todos.",
+      "keyReady": "Clave guardada y lista",
+      "noKey": "Aún no se ha guardado ninguna clave",
+      "changeKey": "Cambiar clave",
+      "addKey": "Añadir clave de API",
+      "getKey": "Obtener una clave",
+      "autoImport": "Importar automáticamente lo generado en la pestaña ComfyUI",
+      "autoImportHelpBefore": "Si se activa, los resultados de los prompts personalizados que se completen mientras la pestaña integrada de ComfyUI esté activa se importarán a la carpeta",
+      "autoImportHelpAfter": "del proyecto actual. Las secuencias de fotogramas detectadas se combinarán en un solo MP4 con los fotogramas por segundo del proyecto.",
+      "disableAutoImport": "Desactivar importación automática",
+      "enableAutoImport": "Activar importación automática",
+      "status": {
+        "endpoint": "Endpoint local: {{endpoint}}",
+        "loadFailed": "No se pudo cargar el puerto local de ComfyUI. Se usará {{port}}.",
+        "invalidConfiguration": "Configuración local de ComfyUI no válida.",
+        "savedEndpoint": "Endpoint local guardado: {{endpoint}}",
+        "invalidPort": "Puerto local de ComfyUI no válido. Introduce un número entre 1 y 65535.",
+        "testing": "Probando {{endpoint}}…",
+        "connected": "Conexión establecida con {{endpoint}}",
+        "http403": "ComfyUI devolvió HTTP 403. Activa CORS o usa el iniciador integrado de Drama Studio.",
+        "httpError": "ComfyUI devolvió HTTP {{status}}.",
+        "connectFailed": "No se pudo conectar con {{endpoint}}.",
+        "resetFailed": "No se pudo restablecer el puerto local de ComfyUI.",
+        "resetEndpoint": "Se restableció el endpoint local: {{endpoint}}"
+      }
+    },
+    "agents": {
+      "serverDescription": "Acceso local al proyecto para agentes de AI. Pueden inspeccionar y revisar el proyecto abierto, solucionar problemas de configuración local de ComfyUI, realizar determinadas acciones reversibles en la línea de tiempo, el texto y los efectos e iniciar exportaciones de entrega."
+    },
+    "launcher": {
+      "desktopOnly": "El iniciador de ComfyUI solo está disponible en la versión de escritorio.",
+      "saveFailed": "No se pudo guardar la configuración del iniciador.",
+      "actionFailed": "No se pudo realizar la acción.",
+      "states": {
+        "unknown": "desconocido",
+        "offline": "sin conexión",
+        "starting": "iniciando…",
+        "running": "en ejecución",
+        "external": "externo",
+        "stopping": "deteniendo…",
+        "stopped": "detenido",
+        "crashed": "cierre inesperado"
+      },
+      "status": {
+        "notRunning": "ComfyUI no está en ejecución.",
+        "notDetected": "No se detectó ComfyUI.",
+        "appNotRunning": "ComfyUI.app no está en ejecución.",
+        "appNotDetected": "No se detectó ComfyUI.app.",
+        "endpoint": "Endpoint: {{endpoint}}",
+        "noEndpoint": "No hay ningún endpoint configurado"
+      },
+      "start": "Iniciar",
+      "stop": "Detener",
+      "restart": "Reiniciar",
+      "refresh": "Volver a detectar ComfyUI",
+      "externalHelp": "ComfyUI ya está en ejecución, pero no se inició desde Drama Studio. Detenlo desde la ventana donde lo iniciaste y selecciona Iniciar para que Drama Studio lo gestione. Así se podrá reiniciar automáticamente tras instalar paquetes de nodos.",
+      "mode": "Modo del iniciador",
+      "macAppHelp": "Abrir la aplicación oficial de Mac y conectar cuando esté lista.",
+      "script": "Script",
+      "scriptHelp": "Ejecutar un iniciador .sh personalizado o una instalación independiente de ComfyUI.",
+      "useDefault": "Usar valor predeterminado",
+      "browse": "Examinar…",
+      "noApp": "No hay ninguna aplicación configurada. Selecciona ComfyUI.app para que Drama Studio la abra por ti.",
+      "macBehaviorHelp": "Drama Studio abre la aplicación de Mac, espera a que responda el endpoint configurado de ComfyUI y puede pedir a macOS que la cierre o la vuelva a abrir.",
+      "background": "Iniciar en segundo plano",
+      "backgroundHelp": "Abrir ComfyUI.app de forma oculta para mantener en primer plano la pestaña integrada de ComfyUI.",
+      "backgroundToggle": "Activar o desactivar el inicio en segundo plano de ComfyUI.app",
+      "launcherScript": "Script de inicio",
+      "noLauncher": "No hay ningún iniciador configurado. Elige run_nvidia_gpu.bat o su equivalente para que Drama Studio inicie ComfyUI por ti.",
+      "detectedNearby": "Detectado cerca de tu carpeta de ComfyUI",
+      "behavior": "Comportamiento",
+      "autoStart": "Iniciar ComfyUI al abrir Drama Studio",
+      "autoStartHelp": "Desactivado por defecto. Si lo activas, Drama Studio inicia ComfyUI automáticamente al abrirse.",
+      "autoStartToggle": "Activar o desactivar el inicio automático",
+      "keepRunning": "Mantener ComfyUI en ejecución al salir de Drama Studio",
+      "keepRunningHelp": "Si se activa, al cerrar Drama Studio se mantendrá ComfyUI abierto en segundo plano sin preguntar.",
+      "keepRunningToggle": "Cambiar si ComfyUI sigue en ejecución al salir",
+      "noBrowser": "No abrir ComfyUI en una pestaña del navegador al iniciar",
+      "noBrowserHelpBefore": "Activado por defecto. Drama Studio pasa el argumento",
+      "noBrowserHelpAfter": "para que la pestaña clásica de ComfyUI no tome el foco cada vez que se inicia.",
+      "noBrowserToggle": "Cambiar el bloqueo del inicio automático",
+      "advanced": "Avanzado",
+      "timeout": "Tiempo máximo de inicio (segundos)",
+      "timeoutHelpBefore": "Si ComfyUI no responde en",
+      "timeoutHelpAfter": "en este plazo tras el inicio, Drama Studio dejará de esperar y detendrá el proceso.",
+      "extraArgs": "Argumentos adicionales",
+      "extraArgsHelp": "Se añaden al script de inicio. Las cadenas entre comillas se mantienen juntas.",
+      "logs": "Registros",
+      "openLogViewer": "Abrir visor de registros",
+      "openLogFile": "Abrir archivo de registro",
+      "noLog": "Aún no se ha escrito ningún registro en esta sesión.",
+      "connectionHelpBefore": "Drama Studio se comunica con ComfyUI en",
+      "connectionHelpMiddle": ". Cambia el puerto en",
+      "connectionHelpAfter": "si necesitas otro.",
+      "working": "Procesando…"
+    },
+    "paths": {
+      "outputDirectory": "Carpeta de salida",
+      "selectOutputDirectory": "Seleccionar carpeta de salida",
+      "workflowsDirectory": "Carpeta de flujos de trabajo",
+      "selectWorkflowsDirectory": "Seleccionar carpeta de flujos de trabajo"
+    },
+    "workflowSetup": {
+      "manager": "Gestor de configuración de flujos de trabajo",
+      "managerHelp": "Comprueba todos los flujos de trabajo incluidos, descarga modelos locales seleccionados desde la aplicación y consulta los pasos manuales pendientes cuando no sea seguro automatizarlos.",
+      "recheckAll": "Volver a comprobar todo",
+      "tracked": "Flujos de trabajo integrados supervisados",
+      "ready": "Listos para usar",
+      "autoInstallWorkflows": "Flujos de trabajo con instalación automática",
+      "localConnection": "Conexión local con ComfyUI",
+      "connection": {
+        "saved": "Endpoint guardado: {{endpoint}}",
+        "testing": "Probando {{endpoint}}…",
+        "connected": "Conexión establecida con {{endpoint}}",
+        "failed": "No se pudo conectar con {{endpoint}}{{detail}}"
+      },
+      "comfyFolder": "Carpeta de ComfyUI",
+      "comfyFolderHelp": "La instalación automática necesita la carpeta raíz de tu instalación local de ComfyUI para que Drama Studio sepa dónde colocar los nodos personalizados y los modelos.",
+      "choose": "Elegir",
+      "clear": "Borrar",
+      "folderValid": "La carpeta de ComfyUI parece válida.",
+      "selectFolder": "Selecciona tu carpeta de ComfyUI para habilitar las instalaciones.",
+      "installPlan": "Plan de instalación",
+      "installPlanHelp": "Selecciona los flujos de trabajo que quieres preparar. La aplicación solo intenta instalar los componentes aprobados. Los demás se muestran como tareas manuales pendientes.",
+      "selected": "Flujos de trabajo seleccionados",
+      "downloadableModels": "Modelos descargables",
+      "installableNodes": "Paquetes de nodos instalables",
+      "manualFollowups": "Tareas manuales pendientes",
+      "sectionId": "ID de sección",
+      "installSelected": "Instalar selección",
+      "filters": "Filtros de flujos de trabajo",
+      "filtersHelp": "Filtra la biblioteca por entorno de ejecución o muestra el paquete básico para generar videos musicales.",
+      "selectVisible": "Seleccionar los instalables visibles",
+      "filterLabels": {
+        "all": "Todos los flujos de trabajo",
+        "local-workflows": "Flujos de trabajo locales",
+        "cloud-workflows": "Flujos de trabajo en la nube",
+        "music-video-kit": "Music Video Kit"
+      },
+      "filterTaglines": {
+        "local-workflows": "Flujos de trabajo que se ejecutan en tu instalación de ComfyUI con hardware local.",
+        "cloud-workflows": "Flujos de trabajo que usan nodos de socios o de API y créditos en lugar de descargar modelos locales.",
+        "music-video-kit": "Letras sincronizadas, preparación de voces y generación de planos con LTX guiada por audio."
+      },
+      "filterDescriptions": {
+        "local-workflows": "Mostrar solo los flujos de trabajo locales de ComfyUI y la configuración de sus modelos locales y nodos personalizados.",
+        "cloud-workflows": "Mostrar solo los flujos de trabajo en la nube que necesitan nodos de socios o de API, claves o créditos.",
+        "music-video-kit": "La forma más rápida de configurar videos musicales en el modo Director y generar planos para sincronización labial."
+      },
+      "library": "Biblioteca de flujos de trabajo",
+      "libraryHelp": "Explora los flujos incluidos en una cuadrícula o cambia a la vista de lista. Expande una fila o tarjeta para ver todas las dependencias.",
+      "libraryFilteredHelp": "Explora los {{count}} flujos filtrados en una cuadrícula o cambia a la vista de lista. Expande una fila o tarjeta para ver todas las dependencias.",
+      "gallery": "Galería",
+      "list": "Lista"
+    },
+    "appearance": {
+      "theme": "Tema",
+      "active": "Activo",
+      "themes": {
+        "drama-studio": "Tema predeterminado de la marca: superficies en gris carbón cálido, texto crema y detalles en verde lima eléctrico",
+        "midnight": "Gris oscuro neutro inspirado en DaVinci Resolve",
+        "soft-dark": "Contraste más suave con un sutil matiz violeta frío",
+        "high-contrast": "Máxima legibilidad con detalles en azul intenso",
+        "arctic": "Paleta de grises azulados fríos inspirada en editores nórdicos",
+        "ember": "Tonos oscuros cálidos con detalles en ámbar"
+      },
+      "timelineThumbnails": "Miniaturas de clips en la línea de tiempo",
+      "timelineThumbnailsHelp": "Desactívalas en montajes complejos para mostrar los clips como bloques de color y reducir la carga.",
+      "discoverTab": "Mostrar pestaña Descubrir",
+      "discoverTabHelp": "Mantén un acceso directo a obras de la comunidad y tutoriales en la barra superior de pestañas.",
+      "hideDiscoverTab": "Ocultar la pestaña Descubrir",
+      "showDiscoverTab": "Mostrar la pestaña Descubrir"
+    },
+    "notifications": {
+      "completionSound": "Sonido al terminar la generación",
+      "completionSoundHelp": "Reproducir un sonido breve al completarse la cola de Generar.",
+      "volume": "Volumen",
+      "volumeHelp": "0 silencia el sonido y 10 es el volumen máximo.",
+      "off": "Desactivado",
+      "sound": "Sonido",
+      "soundHelp": "Elige el sonido de finalización.",
+      "preview": "Vista previa",
+      "active": "Activo",
+      "sounds": {
+        "soft-chime": {
+          "label": "Campanilla suave",
+          "description": "Un sonido suave de tres notas al terminar."
+        },
+        "clean-ding": {
+          "label": "Campanada clara",
+          "description": "Una alerta más brillante de dos notas."
+        },
+        "subtle-beep": {
+          "label": "Pitido sutil",
+          "description": "Una notificación breve y discreta."
+        }
+      }
+    },
+    "hotkeys": {
+      "introBefore": "Por ahora solo puedes personalizar los atajos específicos del editor. Los atajos básicos como",
+      "introAfter": "y los de copiar y pegar se mantienen fijos.",
+      "recordHelpBefore": "Pulsa una combinación de teclas para registrarla. Pulsa",
+      "recordHelpAfter": "durante el registro para borrar la asignación.",
+      "presets": "Preajustes de teclado",
+      "presetsHelp": "Aplica combinaciones de teclas de editores conocidos solo a las acciones configurables.",
+      "currentPreset": "Preajuste actual",
+      "custom": "Personalizado",
+      "active": "Activo",
+      "presetDescriptions": {
+        "comfystudio": "Atajos predeterminados actuales del editor.",
+        "premiere": "Ctrl+K dividir, Ctrl+Shift+K dividir todo, M marcador, S ajuste magnético.",
+        "resolve": "Ctrl+\\ dividir, Ctrl+Shift+\\ dividir todo, M marcador, N ajuste magnético.",
+        "final-cut": "Ctrl+B dividir, Ctrl+Shift+B dividir todo, M marcador, N ajuste magnético."
+      },
+      "actions": {
+        "timeline": {
+          "playAround": "Reproducir antes y después del corte",
+          "selectToEnd": "Seleccionar clips desde el cabezal hasta el final",
+          "selectFromStart": "Seleccionar clips desde el inicio hasta el cabezal",
+          "splitActive": "Dividir la pista activa en la posición del cabezal",
+          "splitAll": "Dividir todas las pistas en la posición del cabezal",
+          "toggleSnapping": "Activar o desactivar el ajuste magnético",
+          "toggleRipple": "Activar o desactivar la edición en cadena",
+          "toggleClipEnabled": "Activar o desactivar los clips seleccionados",
+          "addMarker": "Añadir marcador en la posición del cabezal",
+          "previousClipBoundary": "Ir al límite de clip visible anterior",
+          "nextClipBoundary": "Ir al siguiente límite de clip visible",
+          "matchFrame": "Localizar fotograma (abrir el origen del clip en el fotograma del cabezal)",
+          "revealInAssets": "Mostrar el recurso del clip en el panel Recursos",
+          "previousMarker": "Ir al marcador anterior",
+          "nextMarker": "Ir al siguiente marcador",
+          "frameAll": "Encuadrar todo el contenido de la línea de tiempo",
+          "zoomToSelection": "Ampliar selección o restaurar vista anterior",
+          "zoomOut": "Alejar la línea de tiempo",
+          "zoomIn": "Acercar la línea de tiempo",
+          "openMoveBy": "Abrir el cuadro de desplazamiento relativo",
+          "openDurationBy": "Abrir el cuadro de cambio de duración",
+          "addTextClip": "Añadir clip de texto en la posición del cabezal",
+          "addTransition": "Añadir transición entre los clips seleccionados",
+          "linkSelection": "Vincular clips seleccionados",
+          "unlinkSelection": "Desvincular clips seleccionados"
+        }
+      },
+      "categories": {
+        "selection": "Selección en la línea de tiempo",
+        "editing": "Edición en la línea de tiempo",
+        "clipState": "Estado de los clips de la línea de tiempo",
+        "navigation": "Navegación por la línea de tiempo",
+        "precision": "Edición de precisión",
+        "text": "Texto de la línea de tiempo",
+        "transitions": "Transiciones de la línea de tiempo",
+        "linking": "Vínculos de la línea de tiempo"
+      },
+      "pressShortcut": "Pulsa un atajo…",
+      "restoreAction": "Restaurar el atajo predeterminado de esta acción",
+      "default": "Predeterminado",
+      "restoreAll": "Restaurar todos los valores predeterminados"
+    },
+    "projectDefaults": {
+      "resolution": "Resolución predeterminada",
+      "frameRate": "Fotogramas por segundo predeterminados"
+    }
+  },
+  "projectDialog": {
+    "title": "Nuevo proyecto",
+    "name": "Nombre del proyecto",
+    "namePlaceholder": "Escribe el nombre del proyecto…",
+    "invalidName": "Nombre no válido. Evita estos caracteres:",
+    "resolution": "Resolución",
+    "enterDimensions": "Introducir dimensiones",
+    "width": "Ancho",
+    "height": "Alto",
+    "frameRate": "Fotogramas por segundo",
+    "settings": "Configuración del proyecto",
+    "summary": "{{width}} × {{height}} a {{fps}} fps",
+    "create": "Crear proyecto",
+    "creating": "Creando…",
+    "createFailed": "No se pudo crear el proyecto. Inténtalo de nuevo.",
+    "createError": "Se produjo un error al crear el proyecto."
+  },
+  "timelineDialog": {
+    "title": "Nueva línea de tiempo",
+    "defaultName": "Línea de tiempo {{number}}",
+    "name": "Nombre de la línea de tiempo",
+    "namePlaceholder": "Escribe el nombre de la línea de tiempo…",
+    "useProjectSettings": "Usar configuración del proyecto",
+    "settings": "Configuración de la línea de tiempo",
+    "projectDefault": "Valor predeterminado del proyecto",
+    "create": "Crear línea de tiempo",
+    "creating": "Creando…",
+    "createFailed": "No se pudo crear la línea de tiempo. Inténtalo de nuevo.",
+    "createError": "Se produjo un error al crear la línea de tiempo."
+  },
+  "timelineSwitcher": {
+    "timeline": "Línea de tiempo",
+    "clipCount": "{{count}} clips",
+    "saveName": "Guardar nombre",
+    "rename": "Cambiar nombre",
+    "duplicate": "Duplicar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar esta línea de tiempo? Esta acción no se puede deshacer.",
+    "newTimeline": "Nueva línea de tiempo…",
+    "duplicateTimeline": "Duplicar línea de tiempo…",
+    "duplicateHelp": "Duplica la línea de tiempo actual para crear una nueva versión"
+  },
+  "confirmDialog": {
+    "title": "Confirmar acción",
+    "confirm": "Confirmar"
+  },
+  "scenesPanel": {
+    "title": "Resumen de escenas",
+    "addScene": "Añadir escena",
+    "newScene": "Nueva escena",
+    "sceneNumber": "Escena {{number}}",
+    "shotCount": "{{count}} planos"
+  },
+  "workflowsPanel": {
+    "title": "Flujos de trabajo",
+    "checkUpdates": "Buscar actualizaciones",
+    "all": "Todos",
+    "installedCount": "Instalados ({{count}})",
+    "available": "Disponibles",
+    "uninstall": "Desinstalar",
+    "download": "Descargar",
+    "downloading": "Descargando…",
+    "storage": "Almacenamiento",
+    "storageUsed": "{{size}} en uso",
+    "categories": {
+      "ImagetoVideo": "Image to Video",
+      "TexttoImage": "Text to Image",
+      "ImagetoImage": "Image to Image"
+    },
+    "items": {
+      "wan22-i2v": {
+        "name": "WAN 2.2 Image to Video",
+        "description": "Generación de video de alta calidad a partir de imágenes"
+      },
+      "cinematic-txt2img": {
+        "name": "Cinematic Text to Image",
+        "description": "Fotogramas de storyboard con estética cinematográfica"
+      },
+      "anime-style": {
+        "name": "Anime Style Frames",
+        "description": "Estética de animación japonesa"
+      },
+      "sketch-to-render": {
+        "name": "Sketch to Render",
+        "description": "Convierte bocetos en fotogramas"
+      },
+      "motion-test": {
+        "name": "Motion Test",
+        "description": "Pruebas breves de movimiento"
+      }
+    }
+  },
+  "fontPicker": {
+    "ariaLabel": "Familia tipográfica",
+    "loading": "Cargando fuentes instaladas…",
+    "retry": "Fuentes instaladas no disponibles · Reintentar",
+    "unavailableTitle": "Las fuentes instaladas no están disponibles temporalmente."
+  },
+  "textPanel": {
+    "sampleText": "Texto de ejemplo",
+    "textContent": "Contenido del texto",
+    "placeholder": "Escribe tu texto…",
+    "fontFamily": "Familia tipográfica",
+    "size": "Tamaño: {{size}} px",
+    "weight": "Grosor",
+    "alignment": "Alineación",
+    "left": "Izquierda",
+    "center": "Centro",
+    "right": "Derecha",
+    "colors": "Colores",
+    "textColor": "Color del texto",
+    "strokeColor": "Color del contorno",
+    "strokeWidth": "Grosor del contorno",
+    "background": "Fondo",
+    "color": "Color",
+    "opacity": "Opacidad",
+    "dropShadow": "Sombra paralela",
+    "duration": "Duración",
+    "titleAnimation": "Animación del título",
+    "none": "Ninguna",
+    "animationHelp": "Se aplica automáticamente al añadir el clip de texto.",
+    "preview": "Vista previa",
+    "addToTimeline": "Añadir texto a la línea de tiempo",
+    "addAtPlayhead": "El texto se coloca en su propia capa sobre el video, en la posición del cabezal de reproducción",
+    "noVideoTrack": "Añade una pista de video para colocar texto en la línea de tiempo",
+    "presets": "Preajustes",
+    "weights": {
+      "normal": "Normal",
+      "bold": "Negrita",
+      "thin": "Fina",
+      "light": "Ligera",
+      "medium": "Media",
+      "semiBold": "Seminegrita",
+      "extraBold": "Extranegrita",
+      "black": "Muy gruesa"
+    },
+    "animationModes": {
+      "in": "Entrada",
+      "out": "Salida",
+      "inOut": "Entrada y salida"
+    },
+    "animationPresets": {
+      "fade": "Fundido",
+      "slideUp": "Deslizar hacia arriba",
+      "slideDown": "Deslizar hacia abajo",
+      "slideLeft": "Deslizar a la izquierda",
+      "pop": "Rebote",
+      "spinIn": "Entrada con giro"
+    },
+    "stylePresets": {
+      "Title": "Título",
+      "Subtitle": "Subtítulo",
+      "LowerThird": "Rótulo inferior",
+      "Caption": "Subtítulo descriptivo"
+    }
+  },
+  "feedback": {
+    "unavailableTitle": "Pronto podrás enviar comentarios desde la aplicación",
+    "unavailableBody": "Mientras tanto, comparte errores e ideas en nuestro Discord. Copia la información del sistema y pégala en tu informe de error para facilitar la solución.",
+    "copySystemInfo": "Copiar información del sistema",
+    "copied": "Copiado",
+    "emailDescription": "¿Encontraste un error o tienes una idea? Se abrirá tu aplicación de correo con el mensaje listo para enviar al equipo.",
+    "openEmail": "Abrir correo",
+    "thanksEmailBody": "El mensaje ya debería estar listo en tu aplicación de correo. Envíalo desde allí.",
+    "title": "Enviar comentarios",
+    "description": "¿Encontraste un error, echas en falta una función o tienes una sugerencia? Tu mensaje llega directamente al equipo sin necesidad de cuenta, formularios ni GitHub.",
+    "discordTitle": "¿Quieres una respuesta más rápida? Únete a nuestro Discord.",
+    "discordBody": "El equipo participa allí y, a menudo, otro creador ya ha resuelto el mismo problema.",
+    "join": "Unirme",
+    "thanks": "Gracias, recibimos tu mensaje.",
+    "thanksBody": "Tus comentarios llegan directamente al equipo. Si dejaste tu correo, es posible que te escribamos.",
+    "sendAnother": "Enviar otro",
+    "sendFailed": "No se pudieron enviar los comentarios.",
+    "bugPlaceholder": "¿Qué ocurrió y qué esperabas que ocurriera?",
+    "generalPlaceholder": "Cuéntanos qué tienes en mente…",
+    "emailPlaceholder": "Correo para recibir una respuesta (opcional)",
+    "includeDiagnostics": "Incluir información del sistema para facilitar la solución de errores. Solo se enviará lo siguiente:",
+    "collecting": "Recopilando…",
+    "sending": "Enviando…",
+    "unknown": "desconocido",
+    "yes": "sí",
+    "no": "no",
+    "categories": {
+      "bug": "Error",
+      "idea": "Idea",
+      "other": "Otro"
+    },
+    "diagnostics": {
+      "appVersion": "Versión de Drama Studio",
+      "platform": "Plataforma",
+      "os": "OS",
+      "gpu": "GPU",
+      "comfyConnected": "ComfyUI conectado",
+      "screen": "Pantalla"
+    }
+  },
+  "logViewer": {
+    "title": "Registros de ComfyUI",
+    "endpoint": "Endpoint: {{endpoint}}",
+    "filter": "Filtrar…",
+    "resume": "Reanudar actualizaciones en tiempo real",
+    "pause": "Pausar actualizaciones en tiempo real",
+    "paused": "En pausa",
+    "live": "En directo",
+    "autoScroll": "Desplazamiento automático",
+    "copy": "Copiar",
+    "copyHelp": "Copiar líneas filtradas",
+    "copiedLines": "Se copiaron {{count}} líneas",
+    "copyFailed": "No se pudo copiar",
+    "clearView": "Limpiar vista",
+    "clearHelp": "Borra lo que se muestra aquí. El registro en disco sigue creciendo.",
+    "openFile": "Abrir archivo",
+    "noFile": "Aún no hay archivo de registro",
+    "empty": "Aún no hay registros. Aparecerán cuando se inicie ComfyUI.",
+    "noMatch": "Ninguna línea coincide con el filtro actual.",
+    "rolling": " (búfer circular)",
+    "pausedSuffix": " • en pausa",
+    "lineSummary": "{{visible}} de {{total}} líneas{{rolling}}{{paused}}"
+  },
+  "launcherChip": {
+    "states": {
+      "unknown": "ComfyUI",
+      "idle": "sin conexión",
+      "starting": "Iniciando…",
+      "running": "En ejecución",
+      "external": "Externo",
+      "stopping": "Deteniendo…",
+      "stopped": "Detenido",
+      "crashed": "Cierre inesperado"
+    },
+    "summary": {
+      "unavailable": "Iniciador no disponible (fuera de Electron).",
+      "running": "En ejecución • pid {{pid}}{{uptime}}",
+      "up": "activo",
+      "external": "Proceso externo detectado en {{endpoint}}",
+      "notRunning": "ComfyUI no está en ejecución.",
+      "unknown": "Estado de ComfyUI desconocido."
+    },
+    "reprobeHelp": "Volver a detectar ComfyUI",
+    "start": "Iniciar",
+    "stop": "Detener",
+    "restart": "Reiniciar",
+    "script": "Script de inicio",
+    "pickScript": "Elige un script de inicio .bat o .sh",
+    "browse": "Examinar",
+    "logTail": "Últimas líneas del registro",
+    "openViewerHelp": "Abrir el visor completo de registros con búsqueda y filtros",
+    "openViewer": "Abrir visor de registros",
+    "noLogFile": "Aún no se ha escrito ningún archivo de registro",
+    "openLogFile": "Abrir archivo de registro",
+    "noLogs": "Aún no hay registros. Aparecerán cuando se inicie ComfyUI.",
+    "manage": "Gestionar en Configuración → Iniciador de ComfyUI",
+    "apiKeySet": "Clave de API configurada",
+    "apiKeyNeeded": "Se necesita una clave de API",
+    "apiKeySetHelp": "La clave de API de la nube está configurada. Haz clic para gestionarla.",
+    "apiKeyNeededHelp": "Configura tu clave de API de Comfy.org para activar los flujos de trabajo en la nube."
+  },
+  "preview": {
+    "title": "Vista previa",
+    "escExit": "(Pulsa ESC para salir)",
+    "captureHelp": "Guardar un fotograma de la vista previa en los recursos del proyecto",
+    "savingStill": "Guardando fotograma…",
+    "stillSaved": "Fotograma guardado",
+    "still": "Fotograma",
+    "hideInfo": "Ocultar información superpuesta",
+    "showInfo": "Mostrar información superpuesta",
+    "info": "Información",
+    "guides": "Guías",
+    "guidesHelp": "Guías de seguridad y franjas negras",
+    "safeGuides": "Guías de seguridad",
+    "letterbox": "Vista previa con franjas negras",
+    "noLetterbox": "Sin franjas negras",
+    "clear": "Borrar vista previa",
+    "hideTransform": "Ocultar controles de transformación",
+    "showTransform": "Mostrar controles de transformación",
+    "selectVisual": "Selecciona un clip visual activo para mostrar u ocultar los controles de transformación",
+    "closePopout": "Cerrar la ventana independiente de vista previa",
+    "openPopout": "Abrir la vista previa en otra ventana (arrástrala a otro monitor o haz doble clic para verla a pantalla completa)",
+    "exitFullscreen": "Salir de pantalla completa (ESC)",
+    "fullscreen": "Pantalla completa",
+    "emptyTitle": "Sin vista previa seleccionada",
+    "emptyHelp": "Genera un video o selecciona uno en Recursos",
+    "previewTimeline": "Vista previa de la línea de tiempo",
+    "resetView": "Restablecer vista (Home)",
+    "zoomOut": "Alejar",
+    "zoomIn": "Acercar",
+    "fit": "Ajustar",
+    "guide": {
+      "none": {
+        "label": "Sin guías",
+        "description": "Ocultar todas las guías"
+      },
+      "title-safe": {
+        "label": "Zona segura de títulos",
+        "description": "90 % · Mantén el texto dentro"
+      },
+      "action-safe": {
+        "label": "Zona segura de acción",
+        "description": "93 % · Mantén la acción dentro"
+      },
+      "rule-of-thirds": {
+        "label": "Regla de los tercios",
+        "description": "Cuadrícula de 3 × 3 superpuesta"
+      },
+      "center": {
+        "label": "Cruz central",
+        "description": "Marca del punto central"
+      },
+      "all-safe": {
+        "label": "Zonas seguras de títulos y acción",
+        "description": "Ambas zonas seguras"
+      }
+    }
+  },
+  "generate": {
+    "mode": {
+      "generate": "Generar",
+      "director": "Director"
+    },
+    "browser": {
+      "tabs": {
+        "featured": "Destacados",
+        "custom": "Mis flujos de trabajo",
+        "templates": "Plantillas"
+      },
+      "searchTemplates": "Buscar plantillas de ComfyUI, modelos, etiquetas…",
+      "searchWorkflows": "Buscar flujos de trabajo, proveedores, etiquetas…",
+      "filters": {
+        "all": "Todos",
+        "image": "Imagen",
+        "video": "Video",
+        "image-to-video": "Image to Video",
+        "text-to-video": "De texto a video",
+        "text-to-image": "Text to Image",
+        "image-edit": "Edición de imágenes",
+        "video-tools": "Herramientas de video",
+        "audio": "Audio",
+        "utility": "Utilidad"
+      },
+      "sources": {
+        "all": "Todos",
+        "local": "Local",
+        "cloud": "Nube"
+      },
+      "sort": {
+        "popular": "Más usados",
+        "newest": "Más recientes"
+      },
+      "showingWorkflows": "Flujos de trabajo en {{tab}}: {{count}}"
+    },
+    "assets": {
+      "inputSource": "Fuente de entrada",
+      "search": "Buscar recursos…",
+      "assets": "Recursos",
+      "searchingAll": "Buscando en todas las carpetas",
+      "assignTo": "Asignar recurso seleccionado a",
+      "nothingSelected": "Sin selección",
+      "noMatches": "No hay recursos que coincidan",
+      "noneHere": "No hay recursos de tipo {{type}} aquí",
+      "tryDifferent": "Prueba con otra búsqueda u otro nombre de carpeta",
+      "importHelp": "Abre otra carpeta o importa archivos multimedia en la pestaña Recursos",
+      "selectInput": "Selecciona un recurso de entrada o usa un fotograma de la línea de tiempo (clic derecho en la vista previa → Extender con AI)"
+    },
+    "queue": {
+      "title": "Cola",
+      "expand": "Expandir panel de la cola",
+      "collapse": "Contraer panel",
+      "clear": "Vaciar cola",
+      "video": "Añadir video a la cola",
+      "image": "Añadir imagen a la cola",
+      "audio": "Añadir audio a la cola",
+      "keyframes": "Añadir fotogramas clave de {{mode}} a la cola"
+    },
+    "dependencies": {
+      "title": "Dependencias del flujo de trabajo",
+      "recheck": "Volver a comprobar",
+      "recheckHelp": "Volver a comprobar los nodos y modelos necesarios",
+      "offline": "ComfyUI está sin conexión. Inicia ComfyUI para comprobar las dependencias.",
+      "checking": "Comprobando nodos y modelos instalados…",
+      "missing": "Faltan dependencias necesarias. No se podrán añadir tareas a la cola hasta que se instalen.",
+      "missingNodes": "Nodos que faltan:",
+      "missingModels": "Modelos que faltan:",
+      "cloudKey": "Este flujo de trabajo usa la API de Comfy.org. Añade tu clave para activarlo.",
+      "setUpKey": "Configurar clave",
+      "copyReport": "Copiar informe",
+      "loadComfy": "Cargar en ComfyUI",
+      "workflowSetup": "Configuración de flujos de trabajo",
+      "openRegistry": "Abrir registro de nodos",
+      "notRunning": "ComfyUI no está en ejecución. Inícialo para generar contenido."
+    },
+    "info": {
+      "title": "Información del flujo de trabajo",
+      "category": "Categoría",
+      "workflow": "Flujo de trabajo",
+      "hardware": "Nivel de hardware",
+      "unknown": "Desconocido",
+      "runtime": "Entorno de ejecución",
+      "cloudEstimate": "Costo estimado en la nube por ejecución",
+      "needsInput": "Requiere entrada",
+      "yesImage": "Sí (imagen)",
+      "no": "No",
+      "output": "Salida",
+      "resolution": "Resolución",
+      "seed": "Seed"
+    },
+    "tts": {
+      "lineLabel": "Texto para locutar",
+      "linePlaceholder": "Escribe lo que debe decir la voz.",
+      "voiceLabel": "Voz",
+      "modePreset": "Voz predefinida",
+      "modePresetHelp": "Elige una de las voces incluidas.",
+      "modeClone": "Clonar una voz",
+      "modeCloneHelp": "Copia la voz de un clip breve de tus recursos.",
+      "presetLabel": "Voz predefinida",
+      "deliveryLabel": "Interpretación (opcional)",
+      "deliveryPlaceholder": "Por ejemplo: en un susurro, con nerviosismo",
+      "deliveryHelp": "Describe cómo se dice la frase. Funciona con las voces predefinidas.",
+      "referenceLabel": "Voz que se va a clonar",
+      "referenceHelp": "Usa de 3 a 30 segundos de una sola persona hablando con claridad y sin música. Clona únicamente voces que tengas permiso para usar.",
+      "transcriptLabel": "Transcripción del clip (opcional)",
+      "transcriptHelp": "Escribe las palabras exactas del clip para lograr mayor fidelidad.",
+      "languageLabel": "Idioma",
+      "languageAuto": "Detectar a partir del texto"
+    },
+    "shortFilmVoices": {
+      "wiredNote": "Text to Speech ya funciona. Los demás modos de voz están reservados para futuras versiones.",
+      "engineLabel": "Motor de voz",
+      "runtime": {
+        "elevenlabs": "Nube",
+        "qwen3": "Local"
+      },
+      "engineHelp": {
+        "elevenlabs": "Voces en la nube a través de Comfy.org. Consume créditos.",
+        "qwen3": "Voces gratuitas en tu GPU. Elige una voz predefinida o clona una a partir de un clip breve."
+      },
+      "castVoicesLabel": "Voces del reparto",
+      "chooseClip": "Elegir un clip de voz de Recursos",
+      "clonedChip": "Voz clonada",
+      "localNote": "Se ejecuta en ComfyUI con el paquete de nodos TTS-Audio-Suite. El modelo de voz se descarga al usarlo por primera vez.",
+      "integrationNote": "Voces locales gratuitas o una voz clonada de un clip breve."
+    },
+    "shortFilmPackTemplates": {
+      "button": "Desde un paquete importado…",
+      "buttonTitle": "Usar una lista de planos, un guion o una plantilla de prompt de un paquete importado",
+      "title": "Plantillas de paquetes importados",
+      "intro": "Listas de planos, guiones y plantillas de prompts guardados al importar paquetes. Elige una plantilla para verla. Nada cambiará hasta que decidas cómo usarla.",
+      "close": "Cerrar",
+      "loading": "Buscando paquetes importados…",
+      "reading": "Leyendo la plantilla…",
+      "empty": "Aún no hay listas de planos, guiones ni plantillas de prompts en los paquetes importados. Importa un paquete desde Generar › Mis flujos de trabajo › Importar paquete… y vuelve aquí.",
+      "importPack": "Importar un paquete…",
+      "chooseHint": "Elige una plantilla a la izquierda para ver la vista previa.",
+      "kinds": {
+        "shots": "Lista de planos",
+        "script": "Script",
+        "text": "Texto",
+        "json": "JSON"
+      },
+      "shotsFound": "Planos en esta lista: {{count}}",
+      "seconds": "{{count}} s",
+      "moreShots": "…y {{count}} más",
+      "notes": {
+        "truncated": "Solo se usan los primeros {{count}} planos.",
+        "skipped": "Filas vacías omitidas: {{count}}.",
+        "ignoredColumns": "Sin usar: {{columns}}.",
+        "unknownLocations": "Las ubicaciones que no figuran en el paso Ubicaciones ({{names}}) usarán {{location}}. Puedes cambiarlas en el plan de rodaje.",
+        "unknownCharacters": "Fuera del reparto: {{names}}. Añádelos en Personajes si aparecen en pantalla."
+      },
+      "scriptFound": "Escenas: {{scenes}} · Líneas de diálogo: {{lines}}",
+      "replaceShotsWarning": "Planos en el plan actual: {{count}}. Esta lista los reemplazará. Podrás deshacer el cambio de inmediato.",
+      "replaceScriptWarning": "Esto reemplazará el contenido actual del campo Guion. Podrás deshacer el cambio de inmediato.",
+      "useShots": "Usar como plan de rodaje",
+      "replaceShots": "Reemplazar plan de rodaje",
+      "useScript": "Usar como guion",
+      "replaceScript": "Reemplazar guion",
+      "usePremise": "Usar como premisa",
+      "replacePremise": "Reemplazar premisa",
+      "applied": {
+        "shots": "Plan de rodaje creado a partir de «{{title}}» ({{pack}}). Planos: {{count}}.",
+        "screenplay": "Guion creado a partir de «{{title}}» ({{pack}}).",
+        "premise": "Premisa de Historia creada a partir de «{{title}}» ({{pack}})."
+      },
+      "undo": "Deshacer",
+      "undone": "Restaurar el contenido anterior.",
+      "dismiss": "Descartar",
+      "errors": {
+        "desktopOnly": "Los paquetes importados están disponibles en la aplicación de escritorio.",
+        "missing": "Este archivo ya no está en la carpeta del paquete. Vuelve a importar el paquete.",
+        "tooLarge": "Este archivo es demasiado grande para usarlo aquí (más de 5 MB).",
+        "empty": "Este archivo está vacío.",
+        "noShots": "No se encontraron planos en esta lista. Necesita una columna como prompt, description o title.",
+        "format": "Este archivo no es una lista de planos, un guion ni un prompt compatible con Short Film."
+      }
+    }
+  },
+  "stock": {
+    "title": "Banco multimedia",
+    "source": "Fotos y videos de Pexels (uso gratuito)",
+    "searchPlaceholder": "Buscar videos de archivo…",
+    "videos": "Videos",
+    "photos": "Fotos",
+    "search": "Buscar",
+    "home": "Inicio",
+    "homeHelp": "Volver a populares y tendencias",
+    "apiRequired": "Se requiere una clave de API de Pexels",
+    "apiGetKeyAt": "Consigue una clave de API gratuita en",
+    "apiInstructions": " y añádela en Configuración (panel izquierdo → Configuración).",
+    "loadFailed": "No se pudo cargar el contenido de Pexels.",
+    "apiKeyMissing": "Añade tu clave de API de Pexels en Configuración (panel izquierdo → Configuración).",
+    "searchTermRequired": "Escribe un término de búsqueda.",
+    "searchFailed": "La búsqueda en Pexels falló.",
+    "projectRequired": "Primero abre o crea un proyecto.",
+    "addFailed": "No se pudo añadir el recurso de Pexels al proyecto.",
+    "refreshKey": "Ya añadí mi clave. Actualizar",
+    "noResults": "Sin resultados. Prueba con otra búsqueda.",
+    "enterSearch": "Escribe un término y haz clic en Buscar.",
+    "popularVideos": "Videos populares",
+    "trendingPhotos": "Fotos en tendencia",
+    "defaultHelp": "en Pexels. También puedes buscar algo específico arriba.",
+    "preview": "Vista previa",
+    "previewVideo": "Ver video",
+    "addToProject": "Añadir al proyecto",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {{page}} de {{pages}} ({{results}} resultados)",
+    "videoPreview": "Vista previa del video",
+    "closePreview": "Cerrar vista previa",
+    "providedBy": "Fotos y videos de Pexels",
+    "attribution": " · Uso gratuito, sin atribución obligatoria."
+  },
+  "gettingStarted": {
+    "badge": "Primeros pasos",
+    "title": "De la instalación a tu primera generación",
+    "intro": "Drama Studio admite flujos de trabajo de AI locales, en la nube e híbridos. Esta guía te ayudará a empezar. Elige cómo conectarte, prepara los flujos que necesites y empieza a crear.",
+    "closeAria": "Cerrar Primeros pasos",
+    "project": "Proyecto",
+    "untitled": "Sin título",
+    "summary": "Pasos completados para generar contenido: {{ready}}/4",
+    "reopen": "Volver a abrir desde",
+    "setupChecklist": "Lista de comprobación",
+    "quickTour": "Visita rápida",
+    "choosePath": "Elige cómo configurar la aplicación",
+    "choosePathHelp": "Usa Inicio rápido para que Drama Studio te guíe por un kit inicial. Elige Usar mi instalación de ComfyUI si ya tienes una instalación personalizada de ComfyUI y solo necesitas indicar a Drama Studio dónde está.",
+    "quickStartSetup": "Configuración de inicio rápido",
+    "bringComfy": "Usar mi instalación de ComfyUI",
+    "status": {
+      "ready": "Listo",
+      "next": "Siguiente",
+      "needsSetup": "Falta configurar",
+      "connected": "Conectado",
+      "checkPort": "Comprobar puerto",
+      "saved": "Guardado"
+    },
+    "steps": {
+      "projects": "Carpeta de proyectos",
+      "projectsHelp": "Elige dónde guardar los proyectos y los archivos generados.",
+      "connection": "Conexión con ComfyUI",
+      "connectionHelp": "Conecta con ComfyUI local o usa flujos de trabajo en la nube.",
+      "workflow": "Configuración de flujos de trabajo",
+      "workflowHelp": "Abre los kits iniciales para preparar modelos y nodos según tus necesidades.",
+      "generate": "Listo para generar",
+      "generateReady": "La generación local o en la nube está disponible.",
+      "generateHelp": "Conecta con ComfyUI local o añade una clave de API de la nube."
+    },
+    "workspace": {
+      "title": "Carpeta del espacio de trabajo",
+      "description": "Los proyectos, los recursos importados y los archivos generados se guardan en la carpeta de proyectos elegida.",
+      "none": "Aún no has elegido una carpeta de proyectos predeterminada."
+    },
+    "connection": {
+      "title": "Conexión local con ComfyUI",
+      "description": "Drama Studio solo se comunica con un servidor local de ComfyUI en localhost. Si la generación falla de inmediato, revisa primero el puerto guardado.",
+      "savedEndpoint": "Endpoint guardado: {{endpoint}}",
+      "portHelp": "Si tu ventana de ComfyUI usa otro puerto, actualízalo en Configuración antes de generar."
+    },
+    "workflow": {
+      "title": "Requisitos de los flujos de trabajo",
+      "description": "Cada flujo puede requerir nodos personalizados, modelos o una clave de API de socio aunque su archivo ya esté incluido en la aplicación.",
+      "status": "Usa Configuración de flujos de trabajo",
+      "help1": "Abre Configuración > Configuración de flujos de trabajo para analizar todos los flujos incluidos a la vez.",
+      "help2": "En Generar encontrarás herramientas específicas para cada flujo, como Cargar en ComfyUI y Volver a comprobar.",
+      "help3": "Es la forma más rápida de averiguar por qué un flujo funciona en un equipo y falla en otro.",
+      "action": "Configuración de flujos de trabajo"
+    },
+    "cloud": {
+      "title": "Clave de API para flujos de trabajo en la nube",
+      "description": "Una clave de Comfy.org activa los {{count}} flujos iniciales que se renderizan en la nube: Grok, Kling, Vidu, Nano Banana y Seedream.",
+      "saved": "Clave guardada",
+      "optional": "Opcional, pero recomendable",
+      "ready": "Los flujos de trabajo en la nube están listos.",
+      "detail": "Pega tu clave una sola vez para omitir la configuración de la GPU local en estos flujos.",
+      "help1": "Ideal para equipos con poca VRAM. Los flujos en la nube se ejecutan en Comfy.org y cuestan unos centavos por generación.",
+      "help2": "Puedes omitir este paso y volver cuando quieras.",
+      "changeKey": "Cambiar clave",
+      "addKey": "Añadir clave de API"
+    },
+    "stock": {
+      "title": "Configuración del banco multimedia",
+      "description": "La pestaña Banco multimedia usa Pexels. Añade una clave una sola vez para explorar e importar videos o fotos directamente al proyecto.",
+      "ready": "Pexels listo",
+      "optional": "Opcional",
+      "detected": "Se detectó una clave de API de Pexels.",
+      "notDetected": "Aún no se ha detectado ninguna clave de API de Pexels.",
+      "help": "Puedes omitir este paso hasta que necesites contenido de archivo.",
+      "openSettings": "Abrir configuración del banco multimedia",
+      "openTab": "Abrir pestaña Banco multimedia"
+    },
+    "tour": {
+      "intro": "Esta breve introducción te orienta sobre los siguientes pasos. En los videos encontrarás técnicas detalladas de edición y creación de prompts.",
+      "editorTitle": "Espacio de trabajo del editor",
+      "editorDescription": "Aquí podrás editar a diario una vez que hayas añadido archivos multimedia al proyecto.",
+      "editor1": "Panel Recursos: importa videos, audio e imágenes y arrástralos a la línea de tiempo.",
+      "editor2": "Vista previa: revisa el material y envía un fotograma a Generar como fotograma clave inicial.",
+      "editor3": "Línea de tiempo: organiza el montaje con recortes, edición en cadena, ajuste magnético y marcadores.",
+      "editor4": "Inspector: transforma, recorta y ajusta la sincronización, los efectos y el texto del elemento seleccionado.",
+      "openEditor": "Abrir Editor",
+      "generateTitle": "Generar",
+      "generateDescription": "Crea imágenes, videos o audio con flujos locales o en la nube.",
+      "generate1": "El modo Single sirve para tareas individuales de imagen, video o audio.",
+      "generate2": "El modo Director te guía por la configuración, el guion, los fotogramas clave y los videos.",
+      "generate3": "Si a un flujo le faltan modelos o nodos, pulsa Volver a comprobar antes de añadir tareas a la cola.",
+      "stockTitle": "Banco multimedia",
+      "stockDescription": "Busca en Pexels e importa videos o imágenes directamente al proyecto actual.",
+      "stock1": "Ideal para encontrar rápidamente material provisional, inspiración o imágenes de fondo.",
+      "stock2": "Requiere una clave de API de Pexels en Configuración.",
+      "openStock": "Abrir Banco multimedia",
+      "exportTitle": "Exportar",
+      "exportDescription": "Renderiza la línea de tiempo actual en un archivo de entrega y gestiona la cola de exportación.",
+      "export1": "Elige formato, códec, intervalo de renderizado, resolución, FPS y configuración de audio.",
+      "export2": "Añade varias exportaciones a la cola si quieres distintas versiones del resultado.",
+      "openExport": "Abrir Exportar",
+      "settingsTitle": "Configuración",
+      "settingsDescription": "Vuelve aquí cuando cambie la configuración del equipo.",
+      "settings1": "Aquí encontrarás la carpeta de proyectos, el puerto de ComfyUI, la clave de API de la cuenta de Comfy, la clave de Pexels y los valores predeterminados para nuevos proyectos.",
+      "settings2": "Si algo funciona en un equipo y falla en otro, empieza por comparar estos ajustes."
+    },
+    "footer": "Esta guía integrada cubre lo esencial. Consulta los videos para aprender técnicas detalladas de edición y creación de prompts.",
+    "actions": {
+      "openSettings": "Abrir Configuración",
+      "testing": "Probando…",
+      "testConnection": "Probar conexión",
+      "connectionSettings": "Configuración de conexión",
+      "openGenerate": "Abrir Generar"
+    }
+  },
+  "timelineEditor": {
+    "tooltips": {
+      "addVideoTrack": "Añadir pista de video",
+      "addMonoAudioTrack": "Añadir pista de audio mono",
+      "addStereoAudioTrack": "Añadir pista de audio estéreo",
+      "addMarker": "Añadir marcador en la posición del cabezal ({{shortcut}})",
+      "addAdjustmentLayer": "Añadir capa de ajuste a la pista de video activa",
+      "addText": "Añadir texto en la posición del cabezal, en una capa propia sobre el video ({{shortcut}})",
+      "addTextNeedsTrack": "Añade una pista de video para crear texto en la posición del cabezal ({{shortcut}})",
+      "addShape": "Añadir una forma en la posición del cabezal, en una capa propia sobre el video",
+      "addShapeNeedsTrack": "Añade una pista de video para crear formas en la posición del cabezal",
+      "addCaptions": "Transcribir el audio de la línea de tiempo y añadir subtítulos animados en una nueva pista superior",
+      "removeMarker": "Eliminar marcador seleccionado",
+      "splitAll": "Dividir todos los clips de todas las pistas en la posición del cabezal ({{shortcut}})",
+      "splitActive": "Dividir el clip seleccionado o el de la pista activa en la posición del cabezal ({{shortcut}})",
+      "splitActiveUnavailable": "Selecciona un clip o activa una pista y coloca el cabezal sobre el clip para dividirlo ({{shortcut}})",
+      "copy": "Copiar los clips seleccionados ({{shortcut}})",
+      "paste": "Pegar los clips copiados en la pista activa, en la posición del cabezal ({{shortcut}})",
+      "pasteUnavailable": "Primero copia los clips y luego activa una pista para pegarlos en la posición del cabezal ({{shortcut}})",
+      "enableSelected": "Activar los clips seleccionados ({{shortcut}})",
+      "disableSelected": "Desactivar los clips seleccionados ({{shortcut}})",
+      "toggleSelectedUnavailable": "Selecciona clips para activarlos o desactivarlos ({{shortcut}})",
+      "renderSelectedOne": "Renderizar el clip seleccionado en caché para una reproducción fluida",
+      "renderSelectedMany": "Renderizar {{count}} clips seleccionados en caché para una reproducción fluida",
+      "renderUnavailable": "Selecciona clips para renderizarlos en caché",
+      "deleteSelected": "Eliminar los clips seleccionados (Delete o Backspace)",
+      "rippleDeleteSelected": "Eliminar los clips seleccionados y cerrar los huecos (Delete o Backspace)",
+      "deleteGap": "Eliminar y cerrar el hueco seleccionado (Delete o Backspace)",
+      "deleteTransition": "Eliminar la transición seleccionada (Delete o Backspace)",
+      "deleteMarker": "Eliminar el marcador seleccionado (Delete o Backspace)",
+      "deleteUnavailable": "Selecciona clips, un hueco, una transición o un marcador para eliminarlos",
+      "toolAuto": "Edición inteligente: arrastra el centro de un clip para moverlo o sus bordes para recortarlo.",
+      "toolMove": "Solo permite mover o seleccionar clips. Usa Auto para recortar desde los bordes sin cambiar de herramienta.",
+      "toolTrim": "Recorta el inicio o el final del clip desde sus bordes.",
+      "toolRazor": "Haz clic en un clip para dividirlo en la posición del cursor.",
+      "toolSlip": "Arrastra dentro de un clip de video o audio para desplazar su contenido sin mover el clip.",
+      "toolSlide": "Desliza un clip entre dos clips contiguos. Conserva su contenido y duración mientras se ajustan los bordes de los clips vecinos.",
+      "snapping": "Ajuste magnético: {{state}} ({{shortcut}} para cambiar)",
+      "ripple": "Edición en cadena: {{state}} ({{shortcut}} para cambiar). Al mover clips también se desplazan los siguientes.",
+      "magneticMain": "Pista principal magnética: {{state}}. Al eliminar o mover clips en la pista de video inferior se cierran los huecos. Los clips que sueltes allí se insertarán en la secuencia.",
+      "generateMusic": "Generar música con ACE-Step. La duración se calcula a partir de los puntos de entrada y salida.",
+      "selectFromStart": "Seleccionar clips desde el inicio de la línea de tiempo hasta el cabezal ({{shortcut}})",
+      "selectToEnd": "Seleccionar clips desde el cabezal hasta el final de la línea de tiempo ({{shortcut}})",
+      "moveBy": "Desplazar los clips seleccionados según un código de tiempo exacto con signo ({{shortcut}})",
+      "durationBy": "Aumentar o reducir la duración del clip seleccionado en una cantidad exacta{{shortcut}}",
+      "moreTools": "Más herramientas",
+      "frameAll": "Encuadrar todo: ajustar la vista a la línea de tiempo o a todos los clips",
+      "zoomToSelection": "Ampliar selección",
+      "restoreSelectionView": "Restaurar vista anterior",
+      "zoomToSelectionHelp": "Ajustar la vista a los clips seleccionados. Repite la acción para restaurar el zoom y la posición anteriores.",
+      "trackHeightCompact": "Pistas compactas para ver más pistas en pantalla",
+      "trackHeightNormal": "Altura normal de pista",
+      "trackHeightTall": "Pistas altas con espacio para formas de onda y fotogramas clave",
+      "zoomOut": "Alejar",
+      "zoomIn": "Acercar"
+    }
+  },
+  "apiKey": {
+    "title": "Flujos de trabajo en la nube · Clave de API de Comfy.org",
+    "subtitle": "Activa los flujos de trabajo de renderizado en la nube incluidos en Drama Studio.",
+    "unlocks": "Activa",
+    "coverage": "Una sola clave sirve para todos. Pagas a Comfy.org por cada generación (normalmente unos centavos).",
+    "alreadySaved": "Ya hay una clave guardada",
+    "remove": "Quitar",
+    "replacePrompt": "Reemplazar por una clave nueva",
+    "pastePrompt": "Pega tu clave de API",
+    "getKey": "Obtener una clave",
+    "hide": "Ocultar clave",
+    "show": "Mostrar clave",
+    "test": "Probar",
+    "checking": "Verificando con Comfy.org…",
+    "checkingShort": "Verificando…",
+    "accepted": "Comfy.org aceptó la clave.",
+    "pasteFirst": "Primero pega una clave.",
+    "pasteBeforeSave": "Pega tu clave de API de Comfy.org antes de guardar.",
+    "validateFailed": "No se pudo validar en este momento.",
+    "readFailed": "No se pudo leer la clave guardada.",
+    "saveFailed": "No se pudo guardar la clave.",
+    "removeFailed": "No se pudo quitar la clave.",
+    "openFailed": "No se pudo abrir el navegador. Visita platform.comfy.org manualmente.",
+    "storagePrefix": "Tu clave se guarda en este equipo, en la configuración de Drama Studio. Drama Studio la adjunta como",
+    "storageSuffix": "al poner en cola una solicitud de generación en la nube. Solo sale de tu equipo para enviarse a Comfy.org.",
+    "replace": "Reemplazar clave",
+    "save": "Guardar clave"
+  },
+  "footer": {
+    "versionLabel": "versión",
+    "versionAria": "Drama Studio versión {{version}}"
+  },
+  "comfyGate": {
+    "cloudOnly": {
+      "title": "¿No tienes una tarjeta gráfica potente? Empieza sin ComfyUI",
+      "body": "Puedes editar, añadir y traducir subtítulos, guardarlos y exportar de inmediato. Para generar imágenes, video y música con AI necesitas ComfyUI. Podrás configurarlo al abrir esas funciones o cuando quieras.",
+      "button": "Continuar sin ComfyUI"
+    },
+    "backToProject": "Ahora no, volver a Drama Studio",
+    "title": "Drama Studio necesita ComfyUI",
+    "intro": "ComfyUI es el motor gratuito que usa Drama Studio para generar videos, imágenes, música y voces. Instálalo o indica a Drama Studio dónde lo tienes.",
+    "checking": "Buscando ComfyUI en este equipo…",
+    "scanning": "Buscando ComfyUI en tus unidades. Puede tardar unos segundos.",
+    "chooseTitle": "Encontramos varias instalaciones de ComfyUI. ¿Cuál debe usar Drama Studio?",
+    "confirmOneTitle": "Encontramos ComfyUI. ¿Quieres usar esta carpeta?",
+    "confirmHint": "Comprueba primero la ruta completa. Drama Studio usará esta carpeta y el iniciador que está junto a ella.",
+    "useFolder": "Usar esta carpeta",
+    "launcherTitle": "¿Iniciar ComfyUI desde Drama Studio?",
+    "launcherBody": "Encontramos este iniciador junto a tu carpeta de ComfyUI. Se ejecutará cuando pulses Iniciar ComfyUI. Úsalo solo si lo reconoces.",
+    "useLauncher": "Usar este iniciador",
+    "pickLauncher": "Elegir otro archivo…",
+    "skipLauncher": "Omitir por ahora",
+    "launcherLater": "Puedes configurar o cambiar el iniciador más adelante en Configuración.",
+    "notFoundTitle": "ComfyUI aún no está instalado",
+    "notFoundBody": "No encontramos ComfyUI en este equipo.",
+    "step1": "Descarga e instala ComfyUI. La opción más sencilla es la aplicación Comfy Desktop.",
+    "step2": "Ábrela una vez para que termine de configurarse.",
+    "step3": "Vuelve aquí y pulsa Buscar de nuevo.",
+    "download": "Descargar ComfyUI",
+    "searchAgain": "Buscar de nuevo",
+    "locate": "Ya tengo ComfyUI: localizar su carpeta…",
+    "locateTitle": "Selecciona tu carpeta de ComfyUI",
+    "portPrompt": "¿Usas ComfyUI en Docker o en otro puerto?",
+    "portLabel": "Puerto",
+    "connect": "Conectar",
+    "saving": "Comprobando ComfyUI…",
+    "invalidFolder": "Esta carpeta no parece ser la de ComfyUI. Elige la que contiene main.py.",
+    "portFailed": "No hubo respuesta en el puerto {{port}}. Inicia ComfyUI e inténtalo de nuevo.",
+    "footer": "Solo tienes que hacerlo una vez. Drama Studio recordará tu instalación de ComfyUI.",
+    "source": {
+      "running": "En ejecución",
+      "comfyDesktop": "Comfy Desktop",
+      "comfyDesktopLegacy": "ComfyUI Desktop (versión anterior)",
+      "scan": "Encontrado en el disco"
+    }
+  },
+  "setupDoctor": {
+    "title": "Setup Doctor",
+    "intro": "Comprueba qué está listo en este equipo y te indica qué falta en cada área del espacio de trabajo.",
+    "runAgain": "Comprobar de nuevo",
+    "checking": "Verificando…",
+    "lastChecked": "Última comprobación: {{time}}",
+    "summary": {
+      "allReady": "Todo lo necesario está listo",
+      "needsAction": "Por corregir: {{count}}",
+      "warnings": "Por revisar: {{count}}",
+      "optional": "Opcionales: {{count}}",
+      "cloud": "Mejor en la nube: {{count}}"
+    },
+    "chip": {
+      "needsAction": "Configuración: {{count}} por corregir",
+      "ready": "Configuración lista",
+      "guide": "Guía de configuración"
+    },
+    "status": {
+      "ready": "Listo",
+      "needs-action": "Corregir",
+      "warning": "Revisar",
+      "optional": "Opcional",
+      "unavailable": "No disponible",
+      "cloud": "Usar la nube"
+    },
+    "areas": {
+      "computer": {
+        "title": "Este equipo",
+        "description": "Qué puede ejecutar tu hardware localmente y cuándo conviene usar AI en la nube."
+      },
+      "editing": {
+        "title": "Edición y exportación",
+        "description": "Edición en la línea de tiempo, vista previa y exportación de videos terminados."
+      },
+      "captions": {
+        "title": "Subtítulos",
+        "description": "Subtítulos automáticos generados en tu equipo a partir del audio."
+      },
+      "generation": {
+        "title": "Generación con AI",
+        "description": "Generación de planos con ComfyUI local o flujos en la nube. Necesitas al menos una de estas opciones."
+      },
+      "stock": {
+        "title": "Banco multimedia",
+        "description": "Búsqueda de videos y fotos de archivo gratuitos."
+      },
+      "acceleration": {
+        "title": "Aceleración",
+        "description": "Cámara lenta fluida y reescalado por GPU."
+      },
+      "agents": {
+        "title": "Control por agentes",
+        "description": "Permite que los agentes de AI controlen Drama Studio mediante MCP."
+      }
+    },
+    "checks": {
+      "projectsFolder": {
+        "missing": "Aún no has elegido una carpeta de proyectos. Los proyectos y archivos importados necesitan un lugar donde guardarse.",
+        "gone": "La carpeta de proyectos {{path}} ya no existe. Vuelve a seleccionarla o elige otra.",
+        "readOnly": "Drama Studio no puede guardar en {{path}}. Elige una carpeta con permisos de escritura.",
+        "diskFull": "Solo quedan {{free}} libres en la unidad de proyectos. Las importaciones, los renderizados y las exportaciones fallarán. Libera espacio o mueve la carpeta de proyectos.",
+        "diskLow": "Quedan {{free}} libres en la unidad de proyectos. Los proyectos de video crecen rápido. Intenta mantener al menos 20 GB libres.",
+        "ready": "Puedes escribir en la carpeta de proyectos. Espacio libre: {{free}}.",
+        "readyNoSpace": "Puedes escribir en la carpeta de proyectos."
+      },
+      "binary": {
+        "ready": "{{name}} {{version}} funciona correctamente.",
+        "missing": "Falta {{name}}. Las herramientas de importación, exportación y audio no funcionarán. Vuelve a instalar Drama Studio para recuperarlo.",
+        "broken": "{{name}} está instalado, pero no se pudo ejecutar ({{error}}). El antivirus puede bloquearlo. Vuelve a instalar Drama Studio o autoriza su ejecución."
+      },
+      "gpu": {
+        "ready": "La aceleración por GPU está activa para la vista previa y la decodificación de video.",
+        "readyNoDecode": "La aceleración por GPU está activa. La decodificación de video por hardware está desactivada, así que los videos exigentes podrían reproducirse más despacio.",
+        "software": "La vista previa funciona sin aceleración por GPU y la reproducción será lenta. Actualiza el controlador gráfico y reinicia Drama Studio.",
+        "unknown": "No se pudo consultar el estado de la GPU."
+      },
+      "captions": {
+        "unsupported": "Los subtítulos locales todavía no están disponibles en esta plataforma.",
+        "noEngine": "El motor de subtítulos todavía no está instalado. Se descarga una sola vez (unos 150 MB) y después funciona sin conexión.",
+        "noModel": "El motor de subtítulos está instalado, pero aún no tiene un modelo de voz.",
+        "ready": "Motor de subtítulos listo. Modelos de voz: {{count}}."
+      },
+      "comfy": {
+        "ready": "Conexión con ComfyUI en {{endpoint}}.",
+        "offline": "No se puede acceder a ComfyUI local en {{endpoint}} y no hay ninguna clave para la nube guardada. Para generar contenido, inicia ComfyUI o añade una clave para la nube.",
+        "cloudOnly": "Solo nube: iniciaste sin ComfyUI. Puedes editar, añadir subtítulos y exportar. Configura ComfyUI cuando quieras crear imágenes, videos o música con AI.",
+        "offlineCloudOk": "ComfyUI local no está en ejecución en {{endpoint}}. Los flujos en la nube siguen funcionando con tu clave guardada.",
+        "offlineUseCloud": "No se puede acceder a ComfyUI local en {{endpoint}} y este PC no es adecuado para generar video localmente. Añade una clave de Comfy.org para generar planos en la nube."
+      },
+      "cloudKey": {
+        "ready": "Clave para la nube de Comfy.org guardada. Los flujos en la nube están disponibles.",
+        "missing": "Falta la clave para la nube de Comfy.org. Añade una para generar contenido sin una GPU local."
+      },
+      "bridge": {
+        "ready": "El conector de ComfyUI está instalado. Puedes enviar resultados directamente de ComfyUI a Drama Studio.",
+        "missing": "El conector de ComfyUI no está instalado. Añade un botón Send to Drama Studio en ComfyUI."
+      },
+      "launcher": {
+        "ready": "El iniciador de ComfyUI está configurado. Drama Studio puede iniciar y detener ComfyUI por ti.",
+        "missing": "No se ha configurado el iniciador de ComfyUI. Indica a Drama Studio dónde está tu script de inicio para abrir ComfyUI con un clic."
+      },
+      "pexels": {
+        "ready": "Clave de Pexels guardada. Puedes buscar en el banco multimedia.",
+        "missing": "Añade una clave de API gratuita de Pexels para buscar videos y fotos de archivo."
+      },
+      "opticalFlow": {
+        "ready": "El entorno de interpolación de fotogramas está instalado para ofrecer una cámara lenta fluida.",
+        "missing": "Falta el entorno de interpolación de fotogramas y la cámara lenta fluida está desactivada. Vuelve a instalar Drama Studio para recuperarlo."
+      },
+      "rtx": {
+        "ready": "El entorno de reescalado NVIDIA RTX está instalado.",
+        "missing": "El reescalado NVIDIA RTX no está instalado. Podrás instalarlo la primera vez que uses el reescalado RTX en un clip."
+      },
+      "mcp": {
+        "ready": "El control por agentes se ejecuta en {{url}}.",
+        "stopped": "El control por agentes (MCP) no está en ejecución. Solo es necesario si usas agentes de AI con Drama Studio."
+      },
+      "hardware": {
+        "summary": "{{cpu}} ({{cores}} hilos), {{ram}} de RAM, {{gpu}} con {{vram}} de memoria de video.",
+        "summaryNoGpu": "{{cpu}} ({{cores}} hilos), {{ram}} de RAM. No se detectó ninguna tarjeta gráfica dedicada.",
+        "unknown": "No se pudo consultar la información del hardware."
+      }
+    },
+    "fix": {
+      "chooseFolder": "Elegir carpeta",
+      "installCaptions": "Instalar motor de subtítulos",
+      "installingCaptions": "Instalando… {{percent}} %",
+      "connection": "Configuración de conexión",
+      "addKey": "Añadir clave para la nube",
+      "setupComfy": "Configurar ComfyUI",
+      "installBridge": "Instalar conector",
+      "launcher": "Configurar iniciador",
+      "stock": "Añadir clave de Pexels",
+      "agents": "Configuración de agentes",
+      "failed": "No funcionó: {{error}}",
+      "cloudAssistant": "Configurar AI en la nube"
+    },
+    "ai": {
+      "cloudWhy": "¿Por qué usar la nube? Los modelos se ejecutan en GPU de centros de datos y ofrecen buen rendimiento en cualquier equipo. Necesitan conexión a internet, suelen tener un costo por uso y envían tus prompts y archivos al proveedor que elijas.",
+      "local-llm": {
+        "good": "Asistente de AI local: este PC puede ejecutar modelos medianos (aproximadamente 7–14B) con Ollama o LM Studio. Es gratuito, privado y funciona sin conexión.",
+        "limited": "Asistente de AI local: puedes usar modelos pequeños (aproximadamente 3–8B), pero las respuestas serán más lentas y las ediciones de varios pasos menos fiables. Se recomienda usar un modelo en la nube por defecto.",
+        "cloud": "Asistente de AI local: no se recomienda en este PC. Usa un modelo en la nube (Claude, OpenAI o DeepSeek) para el asistente.",
+        "unknown": "Asistente de AI local: no se pudo consultar el hardware, por lo que se desconoce la capacidad local."
+      },
+      "local-image": {
+        "good": "Generación local de imágenes: este PC puede ejecutarla con soltura en ComfyUI.",
+        "limited": "Generación local de imágenes: funciona con modelos ligeros y resoluciones bajas. Los modelos grandes serán lentos o fallarán.",
+        "cloud": "Generación local de imágenes: no se recomienda en este PC. Usa flujos en la nube.",
+        "unknown": "Generación local de imágenes: no se pudo consultar el hardware."
+      },
+      "local-video": {
+        "good": "Generación local de video: este PC puede ejecutar modelos de video locales en ComfyUI.",
+        "limited": "Generación local de video: es posible con modelos pequeños o cuantizados, clips cortos y tiempos de espera largos.",
+        "cloud": "Generación local de video: no se recomienda en este PC. Usa flujos en la nube para generar planos de video.",
+        "unknown": "Generación local de video: no se pudo consultar el hardware."
+      },
+      "reasons": {
+        "vram": "Tu {{gpu}} tiene {{vram}} de memoria de video. Un modelo de AI debe caber en esa memoria para funcionar a una velocidad aceptable. Lo que no cabe pasa a la RAM del sistema y se procesa mucho más despacio.",
+        "unifiedMemory": "Tu Mac comparte {{ram}} de memoria entre el sistema y la GPU. Los modelos de AI pueden usar aproximadamente el 70 %.",
+        "noGpu": "No se encontró una tarjeta gráfica dedicada con suficiente memoria. Los modelos de AI se ejecutarían en la CPU, demasiado lenta para un uso interactivo.",
+        "lowRam": "Este PC tiene {{ram}} de RAM. La AI local necesita al menos 16 GB para funcionar junto con la aplicación, el material de video y el sistema operativo.",
+        "smallModels": "Los modelos que caben son pequeños. Pueden resolver peticiones sencillas, pero a menudo pierden el hilo en ediciones de varios pasos y llamadas a herramientas.",
+        "tooSmallForLlm": "La memoria no basta para un modelo que pueda entender y ejecutar instrucciones de edición de forma fiable.",
+        "imageLimited": "Los modelos de imagen más recientes necesitan 12 GB o más. Con {{vram}} necesitarás versiones más ligeras o cuantizadas.",
+        "videoLimited": "Los modelos de video son los que más recursos de AI consumen. Con {{vram}} necesitarás modelos cuantizados, clips cortos y paciencia.",
+        "tooSmallForVideo": "Los modelos de video actuales suelen necesitar entre 12 y 24 GB de memoria de video. En este equipo podrían fallar o tardar mucho por plano.",
+        "noCuda": "La mayoría de los flujos locales de video e imagen están diseñados para GPU NVIDIA CUDA. Las GPU de {{vendor}} suelen ser incompatibles o mucho más lentas."
+      }
+    }
+  },
+  "guidedTour": {
+    "start": "Iniciar visita guiada",
+    "next": "Siguiente",
+    "back": "Volver",
+    "done": "Listo",
+    "progress": "{{current}} de {{total}}",
+    "welcome": {
+      "help": {
+        "title": "Centro de ayuda",
+        "body": "Respuestas sencillas sobre creación de videos con AI, edición, guardado y exportación. Pulsa F1 en cualquier momento."
+      },
+      "newProject": {
+        "title": "Inicia un proyecto",
+        "body": "Crea un proyecto para empezar. Cada proyecto tiene su propia carpeta para archivos multimedia, renderizados y guardados automáticos."
+      },
+      "openProject": {
+        "title": "Abre un proyecto existente",
+        "body": "Elige una carpeta de proyecto en cualquier lugar del disco, incluso si la has trasladado desde otro equipo."
+      },
+      "setupDoctor": {
+        "title": "Setup Doctor",
+        "body": "Revisa este equipo e indica qué falta para editar, crear subtítulos y generar contenido con AI. También recomienda si conviene usar la AI localmente o en la nube."
+      },
+      "comfy": {
+        "title": "Motor local de AI",
+        "body": "Indica si ComfyUI está en ejecución. ComfyUI genera imágenes y video con tu GPU. Aquí puedes iniciarlo y detenerlo."
+      },
+      "apiKey": {
+        "title": "Generación en la nube",
+        "body": "¿Tu GPU tiene poca potencia? Añade una clave de Comfy.org para generar contenido en la nube."
+      },
+      "discover": {
+        "title": "Ver",
+        "body": "Videotutoriales y proyectos creados con Drama Studio. También están en la sección Ver del Centro de ayuda."
+      },
+      "gettingStarted": {
+        "title": "La ayuda siempre está aquí",
+        "body": "Abre Primeros pasos en cualquier momento para volver a ejecutar Setup Doctor o repetir esta visita."
+      }
+    },
+    "editor": {
+      "modes": {
+        "title": "Espacios de trabajo",
+        "body": "Alterna entre edición, planificación de historias, Motion Studio, generación con AI, banco multimedia y exportación. La última pestaña, Avanzado, abre el editor de nodos de ComfyUI para usuarios avanzados."
+      },
+      "leftPanel": {
+        "title": "Multimedia, texto y efectos",
+        "body": "Importa material, añade títulos y elige efectos aquí. Luego arrástralos a la línea de tiempo."
+      },
+      "preview": {
+        "title": "Vista previa",
+        "body": "Revisa tu montaje. Pulsa Space para reproducir y usa J, K y L para controlar la reproducción."
+      },
+      "inspector": {
+        "title": "Inspector",
+        "body": "Selecciona un clip para ajustar su posición, color, audio y efectos."
+      },
+      "timeline": {
+        "title": "Línea de tiempo",
+        "body": "Organiza los clips en pistas de video y audio. Recorta los bordes, divide con la cuchilla y arrastra para cambiar el orden."
+      },
+      "appMenu": {
+        "title": "Menú de la aplicación",
+        "body": "Guarda, abre la configuración, vuelve a tus proyectos o abre Primeros pasos para repetir esta visita."
+      },
+      "help": {
+        "title": "Centro de ayuda",
+        "body": "Busca en la guía dónde se guardan los archivos, cuándo usar AI local o en la nube y cómo editar, ajustar el sonido y exportar. Pulsa F1 en cualquier momento."
+      },
+      "palette": {
+        "title": "Busca cualquier acción",
+        "body": "Pulsa Ctrl+Shift+P (o haz clic aquí) y escribe lo que quieres hacer: traducir subtítulos, sincronizar labios, detectar pulsos o abrir una opción de configuración. También encontrarás acciones de los menús contextuales."
+      }
+    }
+  },
+  "castLocker": {
+    "title": "Cast & Wardrobe Locker",
+    "intro": "Mantén el rostro de cada personaje entre planos aunque cambie de vestuario de una escena a otra.",
+    "noProject": "Abre un proyecto para gestionar su reparto.",
+    "addMember": "Añadir personaje al reparto",
+    "newMember": "Personaje {{n}}",
+    "empty": "Aún no hay reparto. Añade un personaje, incorpora fotos de su rostro desde un máximo de tres ángulos y añade atuendos. Las generaciones y los fotogramas clave de Short Film conservarán su identidad.",
+    "name": "Nombre",
+    "aliases": "También se conoce como",
+    "aliasesPlaceholder": "Separa los nombres con comas, p. ej., Detective Mara",
+    "identityNotes": "Notas de identidad",
+    "identityPlaceholder": "Describe solo el rostro, el pelo y la edad, p. ej., unos 38 años, pelo oscuro y rizado, pecas. Describe la ropa en un atuendo.",
+    "anchors": {
+      "title": "Referencias faciales",
+      "help": "Usa recortes de cabeza y hombros sin vestuario visible. Cada plano usa la referencia más cercana al ángulo de cámara."
+    },
+    "angles": {
+      "front": "Frente",
+      "threeQuarter": "Tres cuartos (45°)",
+      "profile": "Perfil"
+    },
+    "upload": "Subir una foto",
+    "pickAsset": "O elegir una imagen del proyecto…",
+    "clear": "Borrar",
+    "crop": {
+      "title": "Recortar la referencia facial",
+      "help": "Arrastra el cuadrado sobre la cabeza y los hombros. Deja fuera la ropa y el fondo para poder cambiar de atuendo libremente.",
+      "size": "Tamaño",
+      "use": "Usar este recorte"
+    },
+    "wardrobe": {
+      "title": "Vestuario",
+      "add": "Añadir atuendo",
+      "newName": "Atuendo {{n}}",
+      "help": "Los atuendos se guardan por separado del rostro para que cambiarlos no altere la identidad del personaje. Añade palabras clave, una foto del atuendo (mejor sin cabeza o con las prendas extendidas) o ambas cosas.",
+      "keywordsPlaceholder": "Palabras clave del vestuario, p. ej., gabardina larga beige, sombrero fedora gris",
+      "isDefault": "Atuendo predeterminado",
+      "makeDefault": "Establecer como predeterminado",
+      "reference": "Foto del atuendo",
+      "perScene": "Atuendo por escena",
+      "scenePlaceholder": "Nombre de la escena, p. ej., The Gala",
+      "pickOutfit": "Elige un atuendo"
+    },
+    "remove": "Quitar",
+    "removeMember": "Quitar del reparto",
+    "lock": {
+      "help": "Fijar este personaje en las nuevas imágenes y videos que se generen en este proyecto.",
+      "on": "{{name}} aparece como personaje fijo en las nuevas generaciones.",
+      "apply": "Fijar en las generaciones",
+      "release": "Dejar de fijar"
+    },
+    "tags": {
+      "title": "Etiquetar clips seleccionados",
+      "selectClips": "Selecciona clips en la línea de tiempo para indicar qué personajes aparecen en ellos.",
+      "help": "Clips seleccionados para etiquetar: {{count}}. Las etiquetas indican quién aparece y con qué atuendo.",
+      "saved": "Clips etiquetados: {{count}}."
+    },
+    "consent": "Las fotos de los rostros se envían al modelo que realiza la generación, incluidos los proveedores en la nube. Usa solo fotos de personas que hayan dado su consentimiento.",
+    "button": {
+      "label": "Reparto",
+      "title": "Abrir Cast & Wardrobe Locker",
+      "locked": "Reparto: {{name}}",
+      "lockedTitle": "{{name}} aparece como personaje fijo en las nuevas generaciones. Haz clic para gestionar el reparto."
+    }
+  },
+  "hints": {
+    "projectDialog": {
+      "resolutionIntro": "Elige el formato que mejor se adapte a la plataforma donde publicarás el video.",
+      "frameRateIntro": "¿Tienes dudas? 24 da un aspecto cinematográfico y 30 funciona bien para la mayoría de los videos en línea."
+    },
+    "resolution": {
+      "fullHd": "YouTube y video panorámico convencional",
+      "hd720": "HD más ligero y rápido para borradores o YouTube",
+      "uhd4k": "4K de alta calidad para YouTube y TV",
+      "vertical": "YouTube Shorts, TikTok, Instagram Reels",
+      "square": "Publicaciones en el feed de Instagram y Facebook",
+      "squareLarge": "Imágenes cuadradas con más detalle",
+      "portrait45": "Publicaciones verticales en el feed de Instagram",
+      "cinematic": "Aspecto cinematográfico ultrapanorámico",
+      "custom": "Escribe el ancho y el alto que quieras"
+    },
+    "fps": {
+      "f15": "Ligero: presentaciones y animaciones sencillas",
+      "f15Short": "Presentaciones de diapositivas",
+      "f23976": "Estándar de cine y TV abierta",
+      "f23976Short": "Cine / TV",
+      "f24": "El aspecto clásico del cine",
+      "f24Short": "Aspecto cinematográfico",
+      "f25": "Estándar de TV en Europa y otras regiones PAL",
+      "f25Short": "Regiones PAL",
+      "f30": "La mayoría de los videos en línea y redes sociales",
+      "f30Short": "Video en línea",
+      "f60": "Movimiento fluido para videojuegos y deportes",
+      "f60Short": "Movimiento fluido"
+    },
+    "export": {
+      "format": {
+        "mp4": "Se reproduce en casi cualquier dispositivo. Ideal para YouTube, redes sociales y para compartir.",
+        "webm": "Video web ligero. Algunos teléfonos y editores no pueden abrirlo.",
+        "prores": "Máster de alta calidad y gran tamaño para otras aplicaciones de edición.",
+        "audio": "Solo sonido, sin imagen: música, voz en off o podcasts.",
+        "pngSeq": "Una imagen por fotograma para aplicaciones de VFX y composición.",
+        "gif": "Clip breve y silencioso en bucle para chats y páginas web."
+      },
+      "videoCodec": {
+        "h264": "La opción más compatible. Elígela si tienes dudas.",
+        "h265": "Archivos más pequeños con la misma calidad. Algunos dispositivos antiguos no pueden reproducirlos.",
+        "vp9": "Códec web abierto que usa WebM."
+      },
+      "proresProfile": {
+        "proxy": "La variante más ligera de ProRes para vistas previas rápidas.",
+        "lt": "Archivos más ligeros con buena calidad.",
+        "standard": "Equilibrio entre tamaño y calidad.",
+        "hq": "Alta calidad para el acabado final.",
+        "alpha": "Conserva la transparencia (canal alfa)."
+      },
+      "qualityMode": {
+        "crf": "Mantiene una calidad constante y permite que varíe el tamaño del archivo. Recomendado en la mayoría de los casos.",
+        "bitrate": "Limita la tasa de datos para plataformas con restricciones de tamaño."
+      },
+      "crf": "Un valor menor da más calidad y un archivo más grande. Entre 18 y 23 se ve muy bien.",
+      "bitrate": "Un valor mayor da más calidad y un archivo más grande. Entre 8000 y 12 000 kbps funciona bien para 1080p.",
+      "preset": {
+        "fast": "Codificación más rápida con un archivo algo mayor.",
+        "medium": "Buen equilibrio entre velocidad y tamaño del archivo.",
+        "slow": "Tarda más y genera un archivo algo menor con la misma calidad."
+      },
+      "nvencPreset": {
+        "fast": "Codificación por GPU más rápida y de menor calidad.",
+        "balanced": "Equilibrio entre velocidad y calidad de la GPU.",
+        "best": "Máxima calidad de GPU, con menor velocidad."
+      },
+      "keyframeMode": {
+        "auto": "Deja que decida el codificador. Es adecuado en casi todos los casos.",
+        "manual": "Forzar un fotograma clave cada N fotogramas para plataformas que lo requieran."
+      },
+      "keyframeInterval": "Un fotograma clave cada 2 segundos (48 a 24 fps) funciona bien en la mayoría de las plataformas de streaming.",
+      "resolution": {
+        "project": "Usa las dimensiones de la línea de tiempo. Recomendado.",
+        "scaled": "Tamaño reducido para una exportación de prueba rápida."
+      },
+      "fps": {
+        "project": "Coincide con la línea de tiempo. Recomendado."
+      },
+      "audioCodec": {
+        "aac": "Audio estándar de MP4. Se reproduce en cualquier dispositivo.",
+        "opus": "Audio eficiente que usa WebM.",
+        "wav": "Sin compresión, calidad perfecta y archivo grande.",
+        "mp3": "Archivo pequeño y de amplia compatibilidad con una ligera pérdida de calidad."
+      },
+      "audioSampleRate": {
+        "r44": "Estándar musical (CD y streaming).",
+        "r48": "Estándar de video. Ideal para la mayoría de los proyectos de video."
+      },
+      "audioChannels": {
+        "stereo": "Altavoces izquierdo y derecho. Ideal para la mayoría de los videos.",
+        "mono": "Un canal. Adecuado para grabaciones de voz sin otros sonidos."
+      }
+    },
+    "settings": {
+      "projectDefaults": "Los nuevos proyectos empiezan con estas opciones. Puedes cambiarlas en la ventana Nuevo proyecto."
+    },
+    "generate": {
+      "duration": "Los clips más largos tardan más en generarse y pueden consumir más créditos.",
+      "seed": "Mismo seed + mismo prompt = mismo resultado. Cambia el seed para obtener otra variante.",
+      "randomizeSeed": "Elegir un seed aleatorio para obtener otra variante",
+      "interpolation": "Añade fotogramas intermedios para suavizar el movimiento. Un valor mayor mejora la fluidez, pero tarda más."
+    },
+    "inspector": {
+      "blendMode": "Cómo se combina este clip con las capas inferiores. Normal: sin mezcla. Screen o Lighten: aclara (filtraciones de luz, resplandores). Multiply: oscurece (sombras, texturas).",
+      "trackMatte": "Usa el clip superior como plantilla para que este clip solo se vea a través de su forma (Alpha) o su brillo (Luma).",
+      "speed": "1× es la velocidad normal. Por debajo de 1× se reproduce a cámara lenta y por encima de 1× se acelera."
+    },
+    "captions": {
+      "model": {
+        "base": "La descarga más pequeña y rápida. Ideal para voces claras.",
+        "small": "Mayor precisión con acentos y audio ruidoso. Descarga mediana.",
+        "best": "Máxima precisión. Es la descarga más grande y se recomienda si tienes espacio."
+      }
+    },
+    "audio": {
+      "ducking": {
+        "reductionDb": "Cuánto baja el volumen de la música mientras alguien habla.",
+        "attackMs": "Con qué rapidez baja la música al empezar a hablar.",
+        "holdMs": "Cuánto tiempo se mantiene bajo el volumen de la música durante las pausas breves.",
+        "releaseMs": "Con qué rapidez recupera la música su volumen después.",
+        "thresholdDb": "Qué volumen debe alcanzar la voz para atenuar la música. Un valor menor detecta voces más suaves.",
+        "detector": "RMS ofrece un resultado más suave y adecuado para la mayoría de los diálogos."
+      }
+    }
+  },
+  "help": {
+    "watch": "Ver: videotutoriales",
+    "watchShort": "Ver tutoriales",
+    "checkSetup": "Revisar mi configuración",
+    "startTour": "Iniciar la visita guiada",
+    "button": "Ayuda",
+    "buttonTitle": "Centro de ayuda: guías y respuestas (F1)",
+    "title": "Centro de ayuda",
+    "searchPlaceholder": "Busca en la guía, por ejemplo, «¿dónde se guardan mis videos?»",
+    "searchLabel": "Buscar en la ayuda",
+    "openTop": "abrir el primer resultado",
+    "topics": "Temas",
+    "home": "Inicio de la ayuda",
+    "englishOnly": "Por ahora, esta guía está en inglés.",
+    "resultsCount": "{{count}} resultados",
+    "noResults": "No hay respuestas para «{{query}}»",
+    "noResultsHint": "Prueba con menos palabras o con términos más sencillos. El asistente de AI también puede responder preguntas sobre tu proyecto.",
+    "back": "Volver",
+    "related": "Relacionado",
+    "eyebrow": "Guía de Drama Studio",
+    "heading": "¿Cómo podemos ayudarte?",
+    "subheading": "Respuestas sencillas sobre creación de videos con AI, edición, sonido, guardado y exportación. Busca arriba o elige un tema.",
+    "popular": "Preguntas frecuentes",
+    "startHere": "Empieza aquí",
+    "browse": "Explorar por tema",
+    "articleCount": "{{count}} artículos"
+  },
+  "commandPalette": {
+    "title": "Buscar acciones",
+    "button": "Buscar",
+    "buttonTitle": "Buscar en todas las acciones (Ctrl+Shift+P)",
+    "placeholder": "Buscar acciones, p. ej., «traducir», «srt», «sincronización labial»…",
+    "recent": "Recientes",
+    "forSelection": "Para el clip seleccionado",
+    "actions": "Acciones",
+    "helpArticles": "Artículos de ayuda",
+    "noResults": "Sin coincidencias. Prueba con otra palabra o pulsa F1 para abrir el Centro de ayuda.",
+    "move": "mover",
+    "run": "ejecutar",
+    "anywhere": "abre este menú desde cualquier lugar"
+  },
+  "quickActions": {
+    "title": "Acciones rápidas",
+    "more": "Más",
+    "ai": "AI",
+    "edit": "Editar",
+    "labelColor": "Color de etiqueta"
+  },
+  "comfyRequired": {
+    "title": "{{feature}} requiere ComfyUI",
+    "body": "{{feature}} usa ComfyUI, el motor gratuito de AI. Elegiste iniciar sin él, así que todavía no está configurado.",
+    "local": "Con una tarjeta NVIDIA potente, ComfyUI ejecuta modelos de AI gratis en tu PC.",
+    "cloud": "Sin ella, ComfyUI puede ejecutar modelos en la nube con una clave de Comfy.org (pago por resultado).",
+    "learn": "¿Local o en la nube?",
+    "notNow": "Ahora no",
+    "setup": "Configurar ComfyUI",
+    "backToEditor": "Volver al editor",
+    "generate": "Generación con AI",
+    "comfyTab": "El espacio de trabajo de ComfyUI",
+    "comfyTabTitle": "ComfyUI aún no está configurado"
+  },
+  "promptLibrary": {
+    "button": "Prompts",
+    "buttonTitle": "Biblioteca de prompts: predefinidos, de paquetes y propios",
+    "title": "Biblioteca de prompts",
+    "titleFor": "Biblioteca de prompts para {{field}}",
+    "intro": "Prompts predefinidos, de paquetes importados y propios. Completa los campos y usa o copia el prompt.",
+    "search": "Buscar prompts",
+    "newPrompt": "Nuevo prompt",
+    "close": "Cerrar",
+    "editTitle": "Editar prompt",
+    "newTitle": "Nuevo prompt",
+    "fields": {
+      "title": "Nombre",
+      "titlePlaceholder": "P. ej., persecución en una azotea bajo la lluvia",
+      "category": "Sección",
+      "tags": "Etiquetas (opcionales, separadas por comas)",
+      "tagsPlaceholder": "noir, noche, lluvia",
+      "text": "Prompt",
+      "textPlaceholder": "Escribe el prompt. Pon una palabra entre llaves, como {character}, para crear un campo que podrás completar cada vez."
+    },
+    "blanksHelp": "Consejo: las palabras entre llaves, como {character}, {location} o {mood}, se convierten en campos que completas al usar el prompt. Los campos llamados character, hero o name sugieren personajes de Cast Locker.",
+    "blanksFound": "Campos de este prompt: {{list}}",
+    "cancel": "Cancelar",
+    "save": "Guardar prompt",
+    "viewsLabel": "Secciones de prompts",
+    "views": {
+      "all": "Todos los prompts",
+      "favorites": "Favoritos",
+      "recent": "Usados recientemente",
+      "mine": "Mis prompts",
+      "pack": "De paquetes",
+      "starter": "Predefinidos"
+    },
+    "categories": {
+      "idea": "Ideas y loglines",
+      "outline": "Historias y esquemas",
+      "shot": "Planos (imagen y video)",
+      "style": "Estilos y cámara",
+      "character": "Personajes",
+      "voice": "Voces y diálogo",
+      "music": "Música",
+      "sound": "Efectos de sonido",
+      "negative": "Qué evitar",
+      "other": "Otro"
+    },
+    "noResults": "Ningún prompt coincide con «{{query}}».",
+    "empty": {
+      "favorites": "Aún no tienes favoritos. Haz clic en la estrella de un prompt para guardarlo aquí.",
+      "recent": "Aquí aparecen los prompts que usas o copias.",
+      "mine": "Aún no has guardado ningún prompt. Haz clic en Nuevo prompt o en el botón de marcador junto al campo de un prompt.",
+      "pack": "Aún no hay prompts de paquetes. Importa un paquete con archivos de prompts para verlos aquí.",
+      "other": "Aún no hay nada aquí."
+    },
+    "favorite": "Añadir a favoritos",
+    "unfavorite": "Quitar de favoritos",
+    "fillBlanks": "Completar los campos",
+    "blankFromCast": "Escribe o elige a alguien del reparto",
+    "blankPlaceholder": "Escribe aquí",
+    "stillEmpty": "Campos pendientes: {{list}}. Seguirán entre llaves hasta que los completes.",
+    "useReplace": "Usar este prompt",
+    "useAppend": "Añadir al final",
+    "copy": "Copiar",
+    "openIn": "Abrir en…",
+    "openInHint": "Abre el sitio en tu navegador. Drama Studio Companion completa el prompt para que lo revises y lo envíes. Configúralo en Configuración › Navegador.",
+    "openedIn": "Se abrió {{site}}. Revisa el prompt allí y envíalo tú mismo.",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar este prompt?",
+    "deleteYes": "Eliminar",
+    "saveCopy": "Guardar una copia para editar",
+    "copyTitle": "{{title}} (mi copia)",
+    "pickOne": "Elige un prompt a la izquierda.",
+    "loading": "Cargando tus prompts…",
+    "copied": "Copiado",
+    "saved": "Guardado en Mis prompts",
+    "deleted": "Eliminado",
+    "errors": {
+      "copy": "No se pudo copiar. Selecciona el texto y cópialo manualmente.",
+      "noText": "Escribe primero el prompt.",
+      "save": "No se pudo guardar el prompt.",
+      "openIn": "No se pudo abrir el sitio. Inténtalo de nuevo."
+    },
+    "source": {
+      "pack": "De {{name}}",
+      "mine": "Propios",
+      "starter": "Predefinidos"
+    },
+    "fieldOpen": "Biblioteca",
+    "fieldOpenHint": "Elegir un prompt de la biblioteca",
+    "fieldSaveHint": "Guardar este texto en la biblioteca de prompts",
+    "commandOpen": "Abrir biblioteca de prompts",
+    "commandNew": "Guardar un nuevo prompt en la biblioteca…"
+  },
+  "packImport": {
+    "title": "Importar paquete",
+    "titleWithName": "Importar paquete: {{name}}",
+    "intro": "Carga los flujos de trabajo, prompts y archivos multimedia que otros creadores comparten en un .zip. Tú eliges qué conservar. Nunca se ejecuta el código incluido en un paquete.",
+    "pickHelp": "Elige un .zip o .dspack. Drama Studio lo abre en una carpeta temporal, comprueba cada archivo y te muestra el contenido antes de guardar nada.",
+    "choose": "Elegir un paquete…",
+    "reading": "Abriendo el paquete y comprobando cada archivo…",
+    "by": "por {{author}}",
+    "version": "v{{version}}",
+    "license": "Licencia: {{license}}",
+    "source": "De {{file}}",
+    "readme": "Léeme",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "selectAll": "Todos",
+    "selectNone": "Ninguna",
+    "importButton": "Importar selección ({{count}})",
+    "importing": "Importando…",
+    "importingItem": "Importando {{name}}…",
+    "sections": {
+      "workflows": "Flujos de trabajo de ComfyUI ({{count}})",
+      "workflowsHint": "Guardados en Mis flujos de trabajo › {{pack}}.",
+      "templates": "Plantillas de prompts y listas de planos ({{count}})",
+      "templatesHint": "Se conservan con el paquete y su archivo de instrucciones en la carpeta de datos de Drama Studio.",
+      "media": "Archivos multimedia ({{count}})",
+      "mediaHint": "Las imágenes, el audio y el video van a Recursos › {{pack}}. Las LUT van a tu biblioteca de LUT (Inspector › Color).",
+      "mediaNeedsProject": "Abre un proyecto para importar imágenes, audio y video. Ya puedes importar las LUT.",
+      "code": "Código sin importar ({{count}} archivos)",
+      "codeHint": "Drama Studio no ejecuta ni instala código de paquetes. No se guardó ninguno de estos archivos.",
+      "skipped": "También se omitieron ({{count}})"
+    },
+    "format": {
+      "api": "Formato de API",
+      "ui": "Formato del editor"
+    },
+    "nodeCount": "{{count}} nodos",
+    "check": {
+      "checking": "Comprobando tu instalación de ComfyUI…",
+      "ready": "Todo listo: tu instalación de ComfyUI tiene todos los nodos necesarios.",
+      "offline": "ComfyUI no está conectado, así que aún no se han comprobado los nodos.",
+      "missingNodes": "Nodos que faltan: {{list}}",
+      "missingModels": "Modelos que faltan: {{list}}",
+      "fixHint": "Puedes importarlo de todos modos. Ábrelo desde Mis flujos de trabajo. ComfyUI Manager ofrece instalar los nodos que faltan y Configuración de flujos de trabajo descarga los modelos."
+    },
+    "subtype": {
+      "prompt": "Prompt",
+      "shot-list": "Lista de planos",
+      "script": "Script",
+      "json": "Datos"
+    },
+    "mediaType": {
+      "image": "Imagen",
+      "audio": "Audio",
+      "video": "Video",
+      "lut": "LUT"
+    },
+    "codeType": {
+      "chrome-extension": "Es una extensión de Chrome. Drama Studio no ejecuta extensiones de paquetes.",
+      "script": "Son scripts. Drama Studio no ejecuta scripts de paquetes.",
+      "windows-script": "Son scripts de Windows (.bat, .ps1…). Pueden modificar tu equipo, así que Drama Studio no los ejecuta.",
+      "python": "Es código Python, a menudo un nodo personalizado de ComfyUI. Instala los nodos personalizados con ComfyUI Manager y evita instalarlos desde paquetes.",
+      "program": "Son programas. Drama Studio nunca ejecuta programas de paquetes.",
+      "installer": "Son instaladores. Drama Studio nunca instala software de paquetes.",
+      "extension-package": "Es una extensión de navegador empaquetada. Drama Studio no instala extensiones.",
+      "web-page": "Son páginas web que pueden ejecutar scripts. Drama Studio no las abre."
+    },
+    "codeFiles": "{{count}} archivos",
+    "pattern": {
+      "long-video": "Parece una herramienta para encadenar clips en un video largo. Drama Studio ya incluye esa función. Generar › Short Film Creation planifica cada plano. Para prolongar uno, haz clic derecho en el clip y elige Continuar desde el último fotograma.",
+      "limit-bypass": "Afirma que evita los límites de un servicio. Drama Studio no lo usará. Si lo usas, podrían bloquear tu cuenta.",
+      "automation": "Automatiza clics en un sitio web. En Drama Studio, la cola de generación procesa lotes por ti."
+    },
+    "skipReason": {
+      "link": "enlace sin abrir",
+      "encrypted": "protegido con contraseña",
+      "archive": "paquete anidado sin abrir",
+      "model": "archivo de modelo. Obtén los modelos en Configuración de flujos de trabajo",
+      "too-large": "demasiado grande",
+      "unreadable": "no se pudo leer",
+      "bad-name": "nombre de archivo no válido",
+      "duplicate": "mismo nombre que otro archivo",
+      "unsupported": "tipo de archivo no utilizado"
+    },
+    "moreSkipped": "…y {{count}} más",
+    "done": {
+      "title": "Paquete importado",
+      "workflows": "Flujos añadidos a Mis flujos de trabajo › {{pack}}: {{count}}",
+      "media": "Archivos añadidos a Recursos › {{pack}}: {{count}}",
+      "luts": "LUT añadidas a la biblioteca de LUT: {{count}}",
+      "templates": "Plantillas conservadas con el paquete: {{count}}",
+      "failed": "Sin importar: {{list}}",
+      "openWorkflows": "Abrir Mis flujos de trabajo",
+      "showFolder": "Mostrar carpeta del paquete"
+    },
+    "errors": {
+      "UNSAFE_PATH": "Este paquete contiene un archivo que intenta escribir fuera de su carpeta. Drama Studio no lo abrirá.",
+      "ZIP_BOMB": "Al descomprimirse, este paquete ocupa mucho más de lo indicado. Podría ser una bomba ZIP. Drama Studio no lo abrirá.",
+      "TOO_MANY_FILES": "Este paquete contiene demasiados archivos para importarlo (más de 5000).",
+      "TOO_BIG": "Este paquete ocupa más de 2 GB al descomprimirse. Pide un paquete más pequeño o divídelo.",
+      "NOT_ZIP": "Este archivo no es un .zip o .dspack que Drama Studio pueda abrir.",
+      "NOT_FOUND": "No se encontró ese archivo.",
+      "EMPTY": "No hay nada que importar en este paquete. No contiene flujos de trabajo, prompts ni archivos multimedia.",
+      "EXPIRED": "Este paquete ya no está abierto. Vuelve a abrirlo.",
+      "generic": "Se produjo un error: {{message}}",
+      "desktopOnly": "Solo puedes importar paquetes en la aplicación de escritorio."
+    },
+    "command": "Importar un paquete de flujos de trabajo (.zip)…",
+    "browserButton": "Importar paquete…",
+    "browserButtonTitle": "Cargar flujos de trabajo, prompts y archivos multimedia desde un .zip compartido por un creador",
+    "browserEmptyHint": "¿Tienes un paquete de otro creador? Usa Importar paquete… o suelta aquí el .zip."
+  },
+  "motionStudio": {
+    "title": "Motion Studio",
+    "tagline": "La AI planifica el montaje y tú lo apruebas.",
+    "newProduction": "Nueva producción",
+    "delete": "Eliminar",
+    "empty": "Aún no hay producciones.",
+    "model": "AI: {{label}} · {{model}}",
+    "noModel": "No hay ningún modelo de AI configurado. Puedes usar el montaje rápido. Para crear planes con AI, elige un modelo en Configuración › Agentes.",
+    "noProject": "Abre un proyecto para usar Motion Studio.",
+    "pickRecipe": "¿Qué vas a crear?",
+    "pickRecipeHelp": "Elige una plantilla. Motion Studio usa el material de este proyecto y prepara un plan de escenas para que lo apruebes. Después crea el montaje en una línea de tiempo nueva que puedes seguir editando.",
+    "noMedia": "Este proyecto aún no tiene archivos multimedia. Primero importa videos, imágenes, voz o música, o crea contenido en Generar.",
+    "productionTitle": "Nombre de la producción",
+    "stagesLabel": "Pasos",
+    "stages": {
+      "elements": "Elementos",
+      "brief": "Descripción",
+      "plan": "Plan",
+      "edit": "Editar",
+      "review": "Revisar"
+    },
+    "elementsHelp": "Marca los recursos que quieras usar e indica qué es cada uno. El nombre de los archivos de audio sirve para clasificarlos como música, voz o efecto de sonido.",
+    "role": "Función",
+    "roles": {
+      "footage": "Material de video",
+      "image": "Imagen",
+      "voice": "Voz",
+      "music": "Música",
+      "sfx": "Efecto de sonido"
+    },
+    "next": "Siguiente",
+    "optional": "opcional",
+    "paceLabel": "Ritmo",
+    "pace": {
+      "calm": "Tranquilo",
+      "steady": "Constante",
+      "energetic": "Enérgico"
+    },
+    "options": {
+      "elegiac": "Melancólico",
+      "hopeful": "Esperanzador",
+      "tense": "Tenso",
+      "playful": "Juguetón"
+    },
+    "recipes": {
+      "talking-head": {
+        "title": "Persona a cámara",
+        "blurb": "Tu grabación de una persona hablando, con un montaje más ágil, planos de apoyo, títulos y subtítulos."
+      },
+      "documentary-montage": {
+        "title": "Montaje documental",
+        "blurb": "Una pieza de ambiente creada con tus clips e imágenes al ritmo de la música, con algunos rótulos."
+      },
+      "music-video": {
+        "title": "Video musical",
+        "blurb": "Tus clips al ritmo de una canción, con cortes más rápidos en el estribillo y un título al inicio."
+      },
+      "social-short": {
+        "title": "Video corto para redes",
+        "blurb": "Un clip vertical dinámico que capta la atención en los primeros segundos y usa subtítulos llamativos."
+      }
+    },
+    "questions": {
+      "talking-head": {
+        "topic": "¿De qué trata el video?",
+        "audience": "¿A quién va dirigido?",
+        "aspect": "Forma",
+        "targetSeconds": "Duración en segundos",
+        "mustInclude": "¿Qué debe incluir?"
+      },
+      "documentary-montage": {
+        "topic": "¿De qué trata el montaje?",
+        "tone": "Tono",
+        "aspect": "Forma",
+        "targetSeconds": "Duración en segundos",
+        "mustInclude": "¿Qué debe incluir?"
+      },
+      "music-video": {
+        "topic": "Título de la canción y artista",
+        "mood": "Estética y ambiente",
+        "aspect": "Forma"
+      },
+      "social-short": {
+        "topic": "¿Cómo captarás la atención?",
+        "targetSeconds": "Duración en segundos",
+        "mustInclude": "¿Quieres una llamada a la acción al final?"
+      }
+    },
+    "quickAssemble": "Montaje rápido (sin AI)",
+    "writePlan": "Crear el plan con AI",
+    "rewritePlan": "Volver a redactar",
+    "approvePlan": "Aprobar plan",
+    "planEmpty": "Aún no hay plan. La AI escribe las escenas a partir de tu descripción y tus elementos. Tú las apruebas antes de crear el montaje.",
+    "missingShot": "Falta un plano: créalo en Generar o grábalo",
+    "needs": "Requiere",
+    "writeEdit": "Crear el montaje con AI",
+    "editEmpty": "Aún no hay montaje. Créalo con AI a partir del plan aprobado o usa el montaje rápido sin AI.",
+    "sum": {
+      "length": "Duración",
+      "shots": "Planos",
+      "titles": "Títulos",
+      "transitions": "Transiciones",
+      "voice": "Clips de voz",
+      "music": "Música",
+      "ducking": "La música baja cuando hay voz",
+      "captions": "Subtítulos"
+    },
+    "yes": "Sí",
+    "no": "No",
+    "col": {
+      "shot": "Plano",
+      "from": "Desde",
+      "length": "Duración",
+      "transition": "Transición de entrada"
+    },
+    "applyNote": "Crea una línea de tiempo nueva en este proyecto. La línea de tiempo actual se conserva intacta.",
+    "apply": "Crear línea de tiempo",
+    "applying": "Creando… {{done}}/{{total}}",
+    "applySkipped": "Listo. Se omitieron algunos pasos opcionales: {{list}}.",
+    "applied": "Se creó «{{name}}». Puedes seguir editando esta línea de tiempo y usar Deshacer como de costumbre.",
+    "openEditor": "Abrir en el editor",
+    "noFindings": "No se encontraron problemas.",
+    "tighter": "Dar más ritmo",
+    "calmer": "Dar más calma",
+    "reviseNote": "Cada revisión vuelve a generar el plan. Pulsa Crear línea de tiempo de nuevo para crear otra versión."
+  },
+  "aiSites": {
+    "title": "Crear en un sitio de AI",
+    "intro": "Usa un sitio por el que ya pagas en tu navegador. Drama Studio lo abre con el prompt y las referencias preparados. Tú pulsas Generate allí.",
+    "close": "Cerrar",
+    "groupVideo": "Video",
+    "groupImage": "Imágenes",
+    "kind": "Crear",
+    "kindVideo": "Video",
+    "kindImage": "Imagen",
+    "shape": "Forma",
+    "length": "Duración (s)",
+    "prompt": "Prompt",
+    "promptPlaceholder": "Describe el plano: sujeto, acción, cámara, luz, ambiente…",
+    "references": "Imágenes o clips de referencia ({{count}} de {{max}})",
+    "noReferences": "Puedes enviar imágenes y clips de este proyecto como referencias.",
+    "sent": "Se está abriendo {{site}} en tu navegador con los campos completos. Revísalos y pulsa Generate allí. Cuando termine, haz clic derecho en el resultado y elige Send to Drama Studio. Aparecerá en AI Sites dentro del proyecto.",
+    "recent": "Recientes",
+    "state": {
+      "opening": "Abriendo",
+      "filling": "Completando campos",
+      "waiting": "Esperando a que pulses Generate",
+      "generating": "Generando",
+      "stopped": "Detenido",
+      "failed": "No funcionó",
+      "done": "Listo"
+    },
+    "footnote": "Drama Studio nunca pulsa Generate por ti ni elude el inicio de sesión, los límites o las comprobaciones del sitio.",
+    "send": "Abrir en {{site}}",
+    "pickSite": "Elige un sitio",
+    "sendFailed": "Drama Studio no pudo abrir el sitio. Inténtalo de nuevo.",
+    "command": "Crear en un sitio de AI en tu navegador…",
+    "useInstead": "Usar un sitio de AI en tu navegador como alternativa",
+    "chip": "AI Sites",
+    "chipHint": "Crea contenido en Google Flow, Grok, Kling, Midjourney y otros sitios desde tu navegador",
+    "groupMusic": "Música",
+    "kindAudio": "Canción",
+    "songModeLabel": "Modo",
+    "songSimple": "Sencillo",
+    "songCustom": "Personalizado: letra y estilo",
+    "songDescription": "Descripción de la canción",
+    "songStyle": "Estilo musical",
+    "songDescriptionPlaceholder": "De qué trata la canción y cómo debe sonar",
+    "songStylePlaceholder": "Género, ambiente, instrumentos y tempo, p. ej., synthwave lo-fi, pads cálidos, 90 bpm",
+    "songLyrics": "Letra",
+    "songInstrumental": "Instrumental (sin voces)",
+    "songLyricsPlaceholder": "Escribe aquí la letra. Las etiquetas [Verse], [Chorus] y [Bridge] ayudan a estructurar la canción.",
+    "songTitle": "Título (opcional)",
+    "sentSong": "Se está abriendo {{site}} en tu navegador con los datos de la canción. Revísalos y pulsa Create allí. Cuando termine, haz clic derecho en el reproductor y elige Send to Drama Studio, o descarga la canción y arrástrala a Drama Studio."
+  },
+  "companionInstall": {
+    "dialogTitle": "Drama Studio Companion",
+    "title": "Primero añade Drama Studio Companion a tu navegador",
+    "body": "Drama Studio necesita su extensión de navegador para completar los campos en los sitios de AI. Solo tienes que configurarla una vez.",
+    "step1": "Añade Drama Studio Companion a Chrome o Edge. Es gratis.",
+    "step2": "Abre Companion desde la barra de herramientas del navegador y pulsa Connect.",
+    "step3": "Pulsa Permitir cuando Drama Studio te lo pida.",
+    "addToChrome": "Añadir a Chrome",
+    "waiting": "Esperando a que se conecte tu navegador…",
+    "edgeHint": "¿Usas Edge? Abre la misma página y permite las extensiones de otras tiendas cuando Edge te lo pida.",
+    "openBrowserSettings": "Configuración › Navegador",
+    "notNow": "Ahora no",
+    "checking": "Comprobando el navegador…"
+  },
+  "updates": {
+    "readyTitle": "Drama Studio {{version}} está listo",
+    "readyDetail": "Reinicia para terminar de actualizar. Primero se guardará el proyecto. La actualización también se instalará la próxima vez que salgas.",
+    "restartNow": "Reiniciar ahora",
+    "availableTitle": "Drama Studio {{version}} está disponible",
+    "availableDetail": "Descarga la actualización ahora e instálala al reiniciar.",
+    "download": "Descargar",
+    "outTitle": "Ya salió Drama Studio {{version}}",
+    "outDetail": "Esta copia no puede actualizarse automáticamente. Descarga la versión nueva desde la página de versiones.",
+    "getUpdate": "Obtener actualización",
+    "later": "Más tarde",
+    "dismiss": "Descartar",
+    "statusDetecting": "Comprobando cómo se instaló esta copia…",
+    "statusOff": "Esta copia no busca actualizaciones porque es una versión de desarrollo o una instalación de Microsoft Store que actualiza la propia Store.",
+    "statusIdle": "Drama Studio busca actualizaciones poco después de iniciarse.",
+    "statusChecking": "Buscando actualizaciones…",
+    "statusUpToDate": "Tienes la última versión ({{version}}).",
+    "statusAvailable": "Drama Studio {{version}} está disponible.",
+    "statusDownloading": "Descargando Drama Studio {{version}}…",
+    "statusDownloadingPercent": "Descargando Drama Studio {{version}} ({{percent}} %)…",
+    "statusReady": "Se descargó Drama Studio {{version}}. Reinicia para instalarlo o se instalará la próxima vez que salgas.",
+    "lastChecked": "Última comprobación: {{time}}",
+    "checkNow": "Comprobar ahora",
+    "restartAndUpdate": "Reiniciar y actualizar",
+    "openDownloadPage": "Abrir página de descarga",
+    "downloadNow": "Descargar ahora",
+    "autoDownload": "Descargar actualizaciones automáticamente",
+    "autoDownloadHelp": "Las versiones nuevas se descargan en segundo plano y se instalan al reiniciar. Desactiva esta opción para elegir cuándo descargarlas.",
+    "autoDownloadTurnOff": "Desactivar descargas automáticas",
+    "autoDownloadTurnOn": "Activar descargas automáticas",
+    "notifyHelp": "Esta copia (aplicación portátil de Windows, paquete .deb de Linux o aplicación de Mac) no puede reemplazarse automáticamente. Drama Studio te avisa cuando hay una versión nueva y abre la página de descarga. El instalador de Windows y la AppImage de Linux se actualizan automáticamente.",
+    "errors": {
+      "offline": "No se pudo acceder a GitHub. Comprueba tu conexión a internet e inténtalo de nuevo.",
+      "checksum": "La actualización descargada no superó la comprobación de seguridad y no se instaló. Inténtalo más tarde.",
+      "unsigned": "Drama Studio no ha firmado esta actualización, por lo que no se instaló.",
+      "no-info": "Aún no se encontró información de actualización para esta versión.",
+      "unknown": "No se pudieron buscar actualizaciones. Inténtalo más tarde."
+    }
+  },
+  "saveError": {
+    "title": "No se pudo guardar el proyecto",
+    "detail": "Tus cambios siguen abiertos. Soluciona el problema (por ejemplo, vuelve a conectar la unidad o libera espacio) e inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "saving": "Guardando…"
+  },
+  "bugReport": {
+    "button": "Informar de un error",
+    "buttonTitle": "Informar de un error: abre una incidencia con los datos completos en GitHub",
+    "title": "Informar de un error",
+    "intro": "Cuéntanos qué salió mal. Al pulsar Abrir en GitHub, tu navegador abrirá una incidencia nueva en la página de Drama Studio en GitHub con estos datos para que la envíes desde allí.",
+    "summary": "Título breve",
+    "summaryPlaceholder": "La exportación se detiene al 90 % con los subtítulos activados",
+    "whatHappened": "¿Qué ocurrió?",
+    "steps": "Pasos para reproducir el error",
+    "stepsPlaceholder": "1. Abrir un proyecto\n2. Añadir subtítulos\n3. Exportar como MP4",
+    "expected": "¿Qué esperabas que ocurriera?",
+    "includeSystem": "Añadir mi versión de Drama Studio y la información del sistema (sistema operativo, tarjeta gráfica, tamaño de pantalla y conexión con ComfyUI). No se incluyen nombres de archivo, rutas ni datos personales.",
+    "preview": "Vista previa de lo que recibirá GitHub",
+    "publicNote": "Las incidencias en GitHub son públicas. Para problemas de seguridad, usa Configuración › Enviar comentarios o sigue la política de seguridad. Nunca abras una incidencia pública.",
+    "cancel": "Cancelar",
+    "openGitHub": "Abrir en GitHub",
+    "openFailed": "No se pudo abrir GitHub.",
+    "openedTitle": "GitHub está abierto en tu navegador con los datos del informe completos.",
+    "openedDetail": "Revísalo y pulsa «Create» o «Submit new issue». Necesitas una cuenta gratuita de GitHub. Inicia sesión allí si te lo pide. No se enviará nada hasta que pulses el botón.",
+    "truncated": "El informe era largo y se recortó el final del enlace. Pega el resto en GitHub si es importante.",
+    "done": "Listo",
+    "calloutTitle": "¿Encontraste un error?",
+    "calloutBody": "Informa del error en GitHub. Drama Studio completa el informe por ti."
+  }
+}

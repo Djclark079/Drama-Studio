@@ -180,15 +180,15 @@ function WelcomeScreen() {
   
   // Format date for display
   const formatDate = (isoString) => {
-    if (!isoString) return 'Unknown'
+    if (!isoString) return t('welcome.unknownDate')
     const date = new Date(isoString)
     const now = new Date()
     const diffMs = now - date
     const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24))
     
-    if (diffDays === 0) return 'Today'
-    if (diffDays === 1) return 'Yesterday'
-    if (diffDays < 7) return `${diffDays} days ago`
+    if (diffDays === 0) return t('welcome.today')
+    if (diffDays === 1) return t('welcome.yesterday')
+    if (diffDays < 7) return t('welcome.daysAgo', { count: diffDays })
     return date.toLocaleDateString()
   }
   
@@ -241,11 +241,11 @@ function WelcomeScreen() {
     if (!deleteProjectDialog) return
     const projectPath = deleteProjectDialog.path
     if (!projectPath) {
-      setDeleteProjectError('This project does not have a folder path available, so it can only be removed from the list.')
+      setDeleteProjectError(t('welcome.missingPath'))
       return
     }
     if (!desktopMode || !window.electronAPI?.trashItem) {
-      setDeleteProjectError('Moving a project folder to the Recycle Bin is only available in the desktop app.')
+      setDeleteProjectError(t('welcome.desktopOnly'))
       return
     }
 
@@ -254,12 +254,12 @@ function WelcomeScreen() {
     try {
       const result = await window.electronAPI.trashItem(projectPath)
       if (!result?.success) {
-        throw new Error(result?.error || 'Could not move project folder to the Recycle Bin.')
+        throw new Error(result?.error || t('welcome.trashFailed'))
       }
       removeProjectFromRecentList(deleteProjectDialog)
       setDeleteProjectDialog(null)
     } catch (err) {
-      setDeleteProjectError(err?.message || 'Could not move project folder to the Recycle Bin.')
+      setDeleteProjectError(err?.message || t('welcome.trashFailed'))
     } finally {
       setIsDeletingProject(false)
     }
@@ -333,16 +333,16 @@ function WelcomeScreen() {
         <button
           onClick={handleMinimize}
           className="w-10 h-10 flex items-center justify-center hover:bg-sf-dark-700 transition-colors"
-          title="Minimize"
-          aria-label="Minimize"
+          title={t('bottomBar.minimize')}
+          aria-label={t('bottomBar.minimize')}
         >
           <Minus className="w-4 h-4 text-sf-text-secondary" />
         </button>
         <button
           onClick={handleToggleMaximize}
           className="w-10 h-10 flex items-center justify-center hover:bg-sf-dark-700 transition-colors"
-          title={isRestoreDown ? 'Restore Down' : 'Maximize'}
-          aria-label={isRestoreDown ? 'Restore Down' : 'Maximize'}
+          title={isRestoreDown ? t('bottomBar.restoreDown') : t('bottomBar.maximize')}
+          aria-label={isRestoreDown ? t('bottomBar.restoreDown') : t('bottomBar.maximize')}
         >
           {isRestoreDown ? (
             <Copy className="w-3 h-3 text-sf-text-secondary" />
@@ -353,8 +353,8 @@ function WelcomeScreen() {
         <button
           onClick={handleCloseWindow}
           className="w-10 h-10 flex items-center justify-center hover:bg-red-600 transition-colors"
-          title="Close"
-          aria-label="Close"
+          title={t('common.close')}
+          aria-label={t('common.close')}
         >
           <X className="w-4 h-4 text-sf-text-secondary" />
         </button>
@@ -365,7 +365,7 @@ function WelcomeScreen() {
     <div className="pointer-events-none fixed left-1/2 top-1/2 z-50 w-[min(420px,calc(100vw-32px))] -translate-x-1/2 -translate-y-1/2 rounded-xl border border-sf-dark-600 bg-sf-dark-900/95 px-3 py-2 shadow-2xl shadow-black/40">
       <div className="mb-1.5 flex items-center gap-2 text-xs">
         <Loader2 className="h-3.5 w-3.5 animate-spin text-sf-accent" />
-        <span className="font-medium text-sf-text-primary">Opening project media</span>
+        <span className="font-medium text-sf-text-primary">{t('welcome.openingMedia')}</span>
         <span className="ml-auto font-mono text-[10px] text-sf-text-muted">
           {mediaPreparationCompleted}/{mediaPreparationTotal}
         </span>
@@ -377,7 +377,7 @@ function WelcomeScreen() {
         />
       </div>
       <div className="flex items-center justify-between gap-3 text-[10px] text-sf-text-muted">
-        <span>{mediaPreparation?.label || 'Preparing media...'}</span>
+        <span>{mediaPreparation?.label || t('welcome.preparingMedia')}</span>
         <span>{mediaPreparationPercent}%</span>
       </div>
     </div>
@@ -529,7 +529,7 @@ function WelcomeScreen() {
             type="button"
             data-tour="welcome-setup-doctor"
             onClick={() => setGettingStartedOpen(true)}
-            title="Setup guide: ComfyUI, API keys, workflows"
+            title={t('welcome.setupHint')}
             className={`flex h-9 items-center gap-2 rounded-lg border px-3 font-mono text-[10px] uppercase tracking-[0.12em] transition-colors ${
               setupSummary?.needsAction > 0
                 ? 'border-sf-error/40 bg-sf-error/10 text-sf-error hover:bg-sf-error/20'
@@ -610,13 +610,13 @@ function WelcomeScreen() {
                 <span className="self-start pt-[0.4em] text-[0.3em] font-bold text-sf-text-muted">™</span>
               </div>
               <div className="font-mono text-[11px] uppercase tracking-[0.26em] text-sf-text-muted">
-                Generate shots · Shape edits · Deliver stories
+                {t('welcome.tagline')}
               </div>
             </div>
           </div>
           {/* Subtle attribution */}
           <div className="absolute bottom-3 right-4 font-mono text-[10px] uppercase tracking-wider text-sf-text-muted/60 pointer-events-none">
-            Made with Drama Studio
+            {t('discover.sections.showcase')}
           </div>
         </div>
       ) : null}
@@ -648,7 +648,9 @@ function WelcomeScreen() {
                   className="mt-3 inline-flex items-center gap-2 rounded-lg border border-sf-dark-500 bg-sf-dark-900 px-3 py-2 text-xs text-sf-text-primary hover:border-sf-dark-400 hover:text-white transition-colors"
                 >
                   <FolderOpen className="w-3.5 h-3.5" />
-                  Open latest autosave{lastFailedProjectName ? ` for ${lastFailedProjectName}` : ''}
+                  {lastFailedProjectName
+                    ? t('welcome.openLatestAutosaveFor', { project: lastFailedProjectName })
+                    : t('welcome.openLatestAutosave')}
                 </button>
               )}
             </div>
@@ -777,7 +779,7 @@ function WelcomeScreen() {
                       onClick={(e) => handleDuplicateProject(e, project)}
                       disabled={!desktopMode || !project.path || Boolean(duplicatingProjectKey)}
                       className="flex-shrink-0 p-1.5 rounded-md hover:bg-sf-dark-700 text-sf-text-muted hover:text-sf-text-primary opacity-0 group-hover:opacity-100 transition-opacity disabled:opacity-30 disabled:cursor-not-allowed"
-                      title={desktopMode && project.path ? 'Duplicate project and open copy' : 'Duplicate requires a local project folder'}
+                      title={desktopMode && project.path ? t('welcome.duplicate') : t('welcome.duplicateLocal')}
                     >
                       {isDuplicating ? (
                         <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -789,7 +791,7 @@ function WelcomeScreen() {
                       type="button"
                       onClick={(e) => openDeleteProjectDialog(e, project)}
                       className="flex-shrink-0 p-1.5 rounded-md hover:bg-sf-error/80 text-sf-text-muted hover:text-white opacity-0 group-hover:opacity-100 transition-opacity"
-                      title="Delete or remove project"
+                      title={t('welcome.removeHint')}
                     >
                       <Trash2 className="w-3.5 h-3.5" />
                     </button>
@@ -865,7 +867,7 @@ function WelcomeScreen() {
                         onClick={(e) => handleDuplicateProject(e, project)}
                         disabled={!desktopMode || !project.path || Boolean(duplicatingProjectKey)}
                         className="p-1 rounded-md bg-sf-dark-900/90 hover:bg-sf-dark-700 text-sf-text-muted hover:text-sf-text-primary disabled:opacity-30 disabled:cursor-not-allowed"
-                        title={desktopMode && project.path ? 'Duplicate project and open copy' : 'Duplicate requires a local project folder'}
+                        title={desktopMode && project.path ? t('welcome.duplicate') : t('welcome.duplicateLocal')}
                       >
                         {isDuplicating ? (
                           <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -877,7 +879,7 @@ function WelcomeScreen() {
                         type="button"
                         onClick={(e) => openDeleteProjectDialog(e, project)}
                         className="p-1 rounded-md bg-sf-dark-900/90 hover:bg-sf-error/80 text-sf-text-muted hover:text-white"
-                        title="Delete or remove project"
+                        title={t('welcome.removeHint')}
                       >
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
@@ -975,13 +977,13 @@ function WelcomeScreen() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-4 py-3 border-b border-sf-dark-700">
-              <h3 className="text-sm font-medium text-sf-text-primary">Delete project?</h3>
+              <h3 className="text-sm font-medium text-sf-text-primary">{t('welcome.deleteTitle')}</h3>
               <button
                 type="button"
                 onClick={closeDeleteProjectDialog}
                 disabled={isDeletingProject}
                 className="p-1 rounded hover:bg-sf-dark-700 text-sf-text-muted disabled:opacity-50"
-                title="Close"
+                title={t('common.close')}
               >
                 <X className="w-4 h-4" />
               </button>
@@ -989,7 +991,7 @@ function WelcomeScreen() {
             <div className="px-4 py-4 space-y-3">
               <div>
                 <p className="text-sm text-sf-text-primary">
-                  What do you want to do with <span className="font-medium">{deleteProjectDialog.name}</span>?
+                  {t('welcome.deleteQuestion', { project: deleteProjectDialog.name })}
                 </p>
                 {deleteProjectDialog.path && (
                   <p className="mt-1 text-[11px] text-sf-text-muted break-all">{deleteProjectDialog.path}</p>
@@ -997,10 +999,12 @@ function WelcomeScreen() {
               </div>
               <div className="rounded-lg border border-sf-dark-700 bg-sf-dark-800/60 p-3 text-[11px] text-sf-text-secondary">
                 <p>
-                  <span className="font-medium text-sf-text-primary">Remove from list</span> only hides this project from the selection screen.
+                  <span className="font-medium text-sf-text-primary">{t('welcome.remove')}</span>{' '}
+                  {t('welcome.removeHelp')}
                 </p>
                 <p className="mt-1">
-                  <span className="font-medium text-sf-text-primary">Move to Recycle Bin</span> moves the whole project folder, including assets, renders, autosaves, and cache files.
+                  <span className="font-medium text-sf-text-primary">{t('welcome.trash')}</span>{' '}
+                  {t('welcome.trashHelp')}
                 </p>
               </div>
               {deleteProjectError && (
@@ -1016,7 +1020,7 @@ function WelcomeScreen() {
                 disabled={isDeletingProject}
                 className="px-3 py-1.5 rounded bg-sf-dark-700 hover:bg-sf-dark-600 text-sf-text-secondary text-xs disabled:opacity-50"
               >
-                Cancel
+                {t('common.cancel')}
               </button>
               <button
                 type="button"
@@ -1024,7 +1028,7 @@ function WelcomeScreen() {
                 disabled={isDeletingProject}
                 className="px-3 py-1.5 rounded bg-sf-dark-700 hover:bg-sf-dark-600 text-sf-text-primary text-xs disabled:opacity-50"
               >
-                Remove from list
+                {t('welcome.remove')}
               </button>
               <button
                 type="button"
@@ -1032,7 +1036,7 @@ function WelcomeScreen() {
                 disabled={isDeletingProject || !deleteProjectDialog.path || !desktopMode}
                 className="px-3 py-1.5 rounded bg-sf-error hover:bg-red-500 text-white text-xs disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                {isDeletingProject ? 'Moving...' : 'Move to Recycle Bin'}
+                {isDeletingProject ? t('welcome.moving') : t('welcome.trash')}
               </button>
             </div>
           </div>

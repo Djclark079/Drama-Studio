@@ -6,6 +6,9 @@ Add notes under **Unreleased** as you work. When the version is bumped (every `n
 
 ## [Unreleased]
 
+### Added
+- Choose **Español** in Settings → Language for Spanish project setup, editing controls, generation tools, export settings and help prompts.
+
 ### Fixed
 - **You are told when your project could not be saved.** If saving fails (for example the drive was disconnected or is full), a warning stays at the top right until a save works again, with a **Try again** button. Closing Drama Studio asks first instead of closing without the save.
 - **A save can no longer overwrite a newer one.** If you saved while an autosave was still running, the older save could finish last and undo your latest edit on disk.
